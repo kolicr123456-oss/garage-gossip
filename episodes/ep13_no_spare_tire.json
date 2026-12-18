@@ -1,0 +1,76 @@
+{
+ "title": "Tesla gets a flat on Christmas Eve and finds out it has no spare",
+ "scene": "gas_station",
+ "cast": [
+  "volt",
+  "rusty"
+ ],
+ "music": "winter",
+ "music_seed": 1313,
+ "start_emotions": {
+  "volt": "panic"
+ },
+ "lines": [
+  {
+   "who": "volt",
+   "emotion": "panic",
+   "text": "Mayday! Mayday! I just got a flat tire on Christmas Eve!",
+   "sfx_before": "thud"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Relax, kid. Just throw on your spare."
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Spare? I'm a Tesla. I don't have a spare. I have a can of goo and a phone number."
+  },
+  {
+   "who": "rusty",
+   "emotion": "shocked",
+   "text": "A can of goo?!"
+  },
+  {
+   "who": "volt",
+   "emotion": "sad",
+   "text": "Roadside assistance says they'll be here in... six hours.",
+   "sfx_before": "beep"
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Good thing I always carry a spare. Pop my trunk."
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "text": "Rusty. There's a mushroom in your trunk. Sitting on the tire."
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "That's Gary. He's been guarding that spare since twenty fifteen."
+  },
+  {
+   "who": "volt",
+   "emotion": "tired",
+   "text": "Fine. Gary, may I please borrow your tire?"
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "He says yes. But you have to take him home for Christmas."
+  },
+  {
+   "who": "volt",
+   "emotion": "dead",
+   "text": "Navigation updated. Destination, Grandma's. Passengers, one fungus.",
+   "sfx_before": "chime",
+   "react": {
+    "rusty": "happy"
+   }
+  }
+ ]
+}

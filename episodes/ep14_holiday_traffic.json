@@ -1,0 +1,85 @@
+{
+ "title": "Stuck in Christmas traffic with a Ram, a WRX and a minivan mom",
+ "scene": "street",
+ "cast": [
+  "turbo",
+  "dave",
+  "brenda"
+ ],
+ "music": "chill",
+ "music_seed": 1414,
+ "start_emotions": {
+  "turbo": "panic",
+  "brenda": "tired"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "We've moved four feet in an hour. I think my tires are growing roots."
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "No problem. I'm lifted. I'll just drive over everybody!",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Sweetie, a hundred million people are driving for the holidays. You can't drive over all of them."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "My kids have asked are we there yet two hundred times."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Two hundred?!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "So I started answering in Spanish. Now they're bilingual."
+  },
+  {
+   "who": "turbo",
+   "emotion": "happy",
+   "text": "Wait! We're moving! We're moving!",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "turbo",
+   "emotion": "sad",
+   "text": "Nope. Somebody let a guy merge.",
+   "sfx_before": "screech"
+  },
+  {
+   "who": "dave",
+   "emotion": "angry",
+   "text": "Who let him merge?!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "happy",
+   "text": "I did. It's Christmas, Dave."
+  },
+  {
+   "who": "turbo",
+   "emotion": "tired",
+   "text": "The news said Christmas morning is the best time to drive. Empty roads. Should we just wait?"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Sweetie. Look at the clock. It is Christmas morning.",
+   "sfx_before": "chime",
+   "react": {
+    "turbo": "dead",
+    "dave": "shocked"
+   }
+  }
+ ]
+}
