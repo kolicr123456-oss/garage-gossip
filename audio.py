@@ -32,13 +32,60 @@ def trim(x, thr=0.012, pad=0.03):
     return x[a:b]
 
 
-def tts(text, voice, speed=1.0):
-    key = hashlib.md5(f"{voice}|{speed}|{text}".encode()).hexdigest()
+# How each emotion changes delivery: (pitch shift in semitones, speed multiplier)
+EMOTION_DELIVERY = {
+    "neutral": (0.0, 1.0), "smug": (-0.3, 0.96), "angry": (1.0, 1.06), "shocked": (2.0, 1.08),
+    "sad": (-1.5, 0.92), "happy": (1.2, 1.05), "panic": (2.5, 1.12), "tired": (-1.2, 0.9),
+    "dead": (-2.0, 0.95), "proud": (0.8, 1.0),
+}
+EXCITED = {"angry", "shocked", "happy", "panic", "proud"}
+
+
+def _style(voice):
+    """'am_michael*0.7+am_fenrir*0.3' -> blended style vector; plain names pass through."""
+    if "+" not in voice and "*" not in voice:
+        return voice
+    eng = _engine()
+    total, acc = 0.0, None
+    for part in voice.split("+"):
+        name, _, w = part.partition("*")
+        w = float(w or 1)
+        v = eng.get_voice_style(name.strip()) * w
+        acc = v if acc is None else acc + v
+        total += w
+    return acc / total
+
+
+def _polish(x, semitones):
+    """Pitch shift plus a broadcast-style voice chain (presence, compression)."""
+    import subprocess
+    r = 2 ** (semitones / 12.0)
+    chain = []
+    if abs(semitones) > 0.05:
+        chain.append(f"asetrate={SR * r:.2f},aresample={SR},atempo={1 / r:.5f}")
+    chain += ["highpass=f=70", "equalizer=f=250:t=q:w=1:g=-2", "equalizer=f=3500:t=q:w=1.2:g=3",
+              "equalizer=f=9000:t=q:w=1:g=1.5",
+              "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2"]
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-af", ",".join(chain), "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                       input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(p.stdout, dtype=np.float32).copy()
+
+
+def tts(text, voice, speed=1.0, emotion="neutral", pitch=0.0):
+    dp, ds = EMOTION_DELIVERY.get(emotion, (0.0, 1.0))
+    speed = min(1.4, speed * ds)
+    semis = pitch + dp
+    say = text.strip()
+    if emotion in EXCITED and say.endswith("."):
+        say = say[:-1] + "!"   # the voice model puts more energy into exclamations
+    key = hashlib.md5(f"v2|{voice}|{speed:.3f}|{semis:.2f}|{say}".encode()).hexdigest()
     path = os.path.join(CACHE, key + ".wav")
     if os.path.exists(path):
         x, _ = sf.read(path, dtype="float32")
         return x
-    s, sr = _engine().create(text, voice=voice, speed=speed, lang="en-us")
+    s, sr = _engine().create(say, voice=_style(voice), speed=speed, lang="en-us")
+    s = _polish(np.asarray(s, dtype=np.float32), semis)
     assert sr == SR
     s = trim(np.asarray(s, dtype=np.float32))
     peak = np.max(np.abs(s)) or 1.0

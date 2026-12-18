@@ -75,6 +75,23 @@ def vgrad(cr, y0, y1, stops):
     return g
 
 
+def volume(cr, x0, x1, y0, y1, strength=1.0):
+    """Shade the current path (preserved) so it reads as a rounded 3D surface lit from the top-left."""
+    g = cairo.LinearGradient(x0, 0, x1, 0)
+    g.add_color_stop_rgba(0.0, 0, 0, 0, 0.30 * strength)
+    g.add_color_stop_rgba(0.18, 0, 0, 0, 0.05 * strength)
+    g.add_color_stop_rgba(0.40, 1, 1, 1, 0.10 * strength)
+    g.add_color_stop_rgba(0.75, 0, 0, 0, 0.04 * strength)
+    g.add_color_stop_rgba(1.0, 0, 0, 0, 0.38 * strength)
+    cr.set_source(g); cr.fill_preserve()
+    g = cairo.LinearGradient(0, y0, 0, y1)
+    g.add_color_stop_rgba(0.0, 1, 1, 1, 0.28 * strength)
+    g.add_color_stop_rgba(0.22, 1, 1, 1, 0.0)
+    g.add_color_stop_rgba(0.70, 0, 0, 0, 0.0)
+    g.add_color_stop_rgba(1.0, 0, 0, 0, 0.30 * strength)
+    cr.set_source(g); cr.fill_preserve()
+
+
 # ============================================================ backgrounds
 def bg_parking_lot(cr, rng):
     cr.set_source(vgrad(cr, 0, 1200, [(0, (0.42, 0.70, 0.95)), (1, (0.85, 0.93, 1.0))]))
@@ -259,8 +276,10 @@ def draw_car(cr, c, x, ground, size, st):
     cr.translate(x + st["dx"], ground)
     cr.scale(size, size)
     # shadow
-    cr.set_source_rgba(0, 0, 0, 0.30)
-    ellipse(cr, 0, 0, 0.58 - st["hop"] * 0.3, 0.05); cr.fill()
+    k = max(0.4, 1 - st["hop"] * 4)
+    for i, (rx, ry, a) in enumerate([(0.74, 0.085, 0.06), (0.66, 0.07, 0.08), (0.60, 0.055, 0.12), (0.54, 0.04, 0.18)]):
+        cr.set_source_rgba(0, 0, 0, a * k)
+        ellipse(cr, 0.05, 0.004, rx * (1 - st["hop"] * 0.3), ry); cr.fill()
     cr.translate(0, -st["hop"])
     sq = st["squash"]
     cr.scale(1 - sq * 0.5, 1 + sq)
@@ -272,12 +291,18 @@ def draw_car(cr, c, x, ground, size, st):
     # wheels
     for sx in (-1, 1):
         wx = sx * (bw / 2 - c["wheel_w"] / 2 - 0.03)
-        cr.set_source_rgb(0.08, 0.08, 0.09)
-        rrect(cr, wx - c["wheel_w"] / 2, -c["wheel_h"] - 0.02, c["wheel_w"], c["wheel_h"] + 0.02, 0.04); cr.fill()
-        cr.set_source_rgba(1, 1, 1, 0.12); cr.set_line_width(0.012)
-        for k in range(3):
-            yy = -c["wheel_h"] + 0.03 + k * (c["wheel_h"] - 0.04) / 2.5
-            cr.move_to(wx - c["wheel_w"] / 2 + 0.02, yy); cr.line_to(wx + c["wheel_w"] / 2 - 0.02, yy); cr.stroke()
+        ww, wh = c["wheel_w"], c["wheel_h"] + 0.02
+        rrect(cr, wx - ww / 2, -wh, ww, wh, 0.045)
+        g = cairo.LinearGradient(wx - ww / 2, 0, wx + ww / 2, 0)
+        g.add_color_stop_rgb(0, 0.03, 0.03, 0.035); g.add_color_stop_rgb(0.35, 0.20, 0.20, 0.22)
+        g.add_color_stop_rgb(0.55, 0.13, 0.13, 0.14); g.add_color_stop_rgb(1, 0.02, 0.02, 0.02)
+        cr.set_source(g); cr.fill()
+        cr.save(); rrect(cr, wx - ww / 2, -wh, ww, wh, 0.045); cr.clip()
+        cr.set_source_rgba(0, 0, 0, 0.55); cr.set_line_width(0.014)
+        for k in range(6):
+            yy = -wh + 0.02 + k * (wh - 0.02) / 5.5
+            cr.move_to(wx - ww / 2, yy); cr.line_to(wx + ww / 2, yy + 0.012); cr.stroke()
+        cr.restore()
     if lift > 0.15:  # lifted suspension bits
         cr.set_source_rgb(0.9, 0.25, 0.15)
         for sx in (-1, 1):
@@ -296,6 +321,7 @@ def draw_car(cr, c, x, ground, size, st):
     cr.curve_to(cwt / 2 + 0.03, btop - ch, cwb / 2 - 0.02, btop - ch * 0.5, cwb / 2, btop + 0.02)
     cr.close_path()
     cr.set_source_rgb(*shade(col, 1.05)); cr.fill_preserve()
+    volume(cr, -cwb / 2, cwb / 2, btop - ch, btop + 0.02, 0.9)
     cr.set_source_rgb(*shade(col, 0.45)); cr.set_line_width(lw); cr.stroke()
     # glass
     gi = 0.05
@@ -311,9 +337,17 @@ def draw_car(cr, c, x, ground, size, st):
     dim = 0.55 if st["emo"] == "dead" else 1.0
     cr.set_source(vgrad(cr, gtop, gbot, [(0, (0.55 * dim, 0.80 * dim, 0.95 * dim)), (1, (0.22 * dim, 0.42 * dim, 0.62 * dim))]))
     cr.fill()
-    cr.set_source_rgba(1, 1, 1, 0.35)
-    cr.move_to(-0.18, gbot); cr.line_to(-0.05, gtop); cr.line_to(0.04, gtop); cr.line_to(-0.09, gbot); cr.close_path(); cr.fill()
+    g = cairo.RadialGradient(-0.12, gtop, 0.02, -0.12, gtop, gwb * 0.7)
+    g.add_color_stop_rgba(0, 1, 1, 1, 0.45 * dim); g.add_color_stop_rgba(1, 1, 1, 1, 0)
+    cr.set_source(g); cr.paint()
+    cr.set_source_rgba(1, 1, 1, 0.42)
+    cr.move_to(-0.20, gbot); cr.curve_to(-0.16, gtop + 0.05, -0.08, gtop, -0.04, gtop)
+    cr.line_to(0.04, gtop); cr.curve_to(-0.02, gtop + 0.02, -0.08, gbot - 0.05, -0.10, gbot); cr.close_path(); cr.fill()
+    cr.set_source_rgba(1, 1, 1, 0.25)
     cr.move_to(0.0, gbot); cr.line_to(0.09, gtop); cr.line_to(0.12, gtop); cr.line_to(0.03, gbot); cr.close_path(); cr.fill()
+    g = cairo.LinearGradient(0, gtop, 0, gbot)
+    g.add_color_stop_rgba(0.6, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.35)
+    cr.set_source(g); cr.paint()
     if "babysign" in ex:
         cr.save(); cr.translate(gwb / 2 - 0.12, gbot - 0.09); cr.rotate(math.pi / 4)
         cr.set_source_rgb(1, 0.85, 0.1); cr.rectangle(-0.045, -0.045, 0.09, 0.09); cr.fill()
@@ -334,16 +368,23 @@ def draw_car(cr, c, x, ground, size, st):
         cr.set_source_rgb(0.2, 0.25, 0.3); rrect(cr, -cwt / 2 + 0.06, rt - 0.11, cwt - 0.12, 0.08, 0.04); cr.fill()
     # body
     rrect(cr, -bw / 2, btop, bw, bh, 0.09)
-    cr.set_source(vgrad(cr, btop, btop + bh, [(0, shade(col, 1.08)), (1, shade(col, 0.88))]))
+    cr.set_source(vgrad(cr, btop, btop + bh, [(0, shade(col, 1.12)), (0.5, col), (1, shade(col, 0.80))]))
     cr.fill_preserve()
+    volume(cr, -bw / 2, bw / 2, btop, btop + bh, 1.0)
     cr.set_source_rgb(*shade(col, 0.45)); cr.set_line_width(lw); cr.stroke()
+    # specular streak along the top of the hood
+    g = cairo.LinearGradient(-bw / 2, 0, bw / 2, 0)
+    g.add_color_stop_rgba(0, 1, 1, 1, 0); g.add_color_stop_rgba(0.3, 1, 1, 1, 0.55)
+    g.add_color_stop_rgba(0.6, 1, 1, 1, 0.15); g.add_color_stop_rgba(1, 1, 1, 1, 0)
+    cr.set_source(g); rrect(cr, -bw / 2 + 0.08, btop + 0.018, bw - 0.16, 0.022, 0.011); cr.fill()
     if "stripes" in ex:
         cr.set_source_rgb(0.1, 0.1, 0.1)
         for sx in (-1, 1):
             cr.rectangle(sx * 0.06 - 0.03, btop + 0.005, 0.06, bh - 0.01); cr.fill()
     # bumper
     rrect(cr, -bw / 2 + 0.01, btop + bh * 0.78, bw - 0.02, bh * 0.24, 0.05)
-    cr.set_source_rgb(*(shade(col, 0.6) if "bullbar" not in ex else (0.12, 0.12, 0.12))); cr.fill()
+    bc = shade(col, 0.6) if "bullbar" not in ex else (0.12, 0.12, 0.12)
+    cr.set_source(vgrad(cr, btop + bh * 0.78, btop + bh * 1.02, [(0, shade(bc, 1.35)), (0.25, bc), (1, shade(bc, 0.55))])); cr.fill()
     if "splitter" in ex:
         cr.set_source_rgb(0.08, 0.08, 0.08); rrect(cr, -0.52, btop + bh - 0.01, 1.04, 0.035, 0.015); cr.fill()
     if "bullbar" in ex:
@@ -383,18 +424,29 @@ def draw_car(cr, c, x, ground, size, st):
         if st["emo"] == "dead":
             cr.set_source_rgb(0.35, 0.37, 0.40); cr.paint()
         else:
-            cr.set_source_rgb(1, 1, 0.97); cr.paint()
+            g = cairo.RadialGradient(cx - erx * 0.25, ey - ery * 0.3, 0.005, cx, ey, erx * 1.1)
+            g.add_color_stop_rgb(0, 1, 1, 1); g.add_color_stop_rgb(0.6, 0.95, 0.95, 0.93); g.add_color_stop_rgb(1, 0.72, 0.72, 0.74)
+            cr.set_source(g); cr.paint()
             pr = ery * 0.62 * pscale
             px = cx + st["look"] * erx * 0.38 + st["jit"] * 0.01
             py = ey + (0.012 if st["emo"] == "sad" else 0)
-            cr.set_source_rgb(0.08, 0.08, 0.1); ellipse(cr, px, py, pr, pr); cr.fill()
-            cr.set_source_rgb(1, 1, 1); ellipse(cr, px - pr * 0.35, py - pr * 0.35, pr * 0.3, pr * 0.3); cr.fill()
+            g = cairo.RadialGradient(px - pr * 0.3, py - pr * 0.3, pr * 0.1, px, py, pr)
+            g.add_color_stop_rgb(0, 0.28, 0.26, 0.30); g.add_color_stop_rgb(1, 0.03, 0.03, 0.05)
+            cr.set_source(g); ellipse(cr, px, py, pr, pr); cr.fill()
+            cr.set_source_rgba(1, 1, 1, 0.95); ellipse(cr, px - pr * 0.38, py - pr * 0.38, pr * 0.32, pr * 0.32); cr.fill()
+            cr.set_source_rgba(1, 1, 1, 0.6); ellipse(cr, px + pr * 0.35, py + pr * 0.35, pr * 0.13, pr * 0.13); cr.fill()
             if "lightbar" in ex:  # EV eyes glow a little blue
                 cr.set_source_rgba(0.3, 0.8, 1, 0.18); cr.paint()
         # lids
         cr.set_source_rgb(*shade(col, 0.95))
         if lidt > 0:
-            cr.rectangle(cx - erx - 0.01, ey - ery - 0.01, erx * 2 + 0.02, (ery * 2 + 0.02) * lidt); cr.fill()
+            lh = (ery * 2 + 0.02) * lidt
+            cr.rectangle(cx - erx - 0.01, ey - ery - 0.01, erx * 2 + 0.02, lh); cr.fill()
+            if st["emo"] != "dead":
+                g = cairo.LinearGradient(0, ey - ery - 0.01 + lh, 0, ey - ery + lh + 0.03)
+                g.add_color_stop_rgba(0, 0, 0, 0, 0.25); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+                cr.set_source(g); cr.rectangle(cx - erx, ey - ery - 0.01 + lh, erx * 2, 0.04); cr.fill()
+            cr.set_source_rgb(*shade(col, 0.95))
         if lidb > 0:
             hb = (ery * 2) * lidb
             cr.rectangle(cx - erx - 0.01, ey + ery - hb, erx * 2 + 0.02, hb + 0.01); cr.fill()
@@ -415,7 +467,7 @@ def draw_car(cr, c, x, ground, size, st):
     my = btop + bh * 0.64
     mh = 0.04 + mo * 0.13
     rrect(cr, -mw / 2, my - mh / 2, mw, mh, min(0.03, mh / 2))
-    cr.set_source_rgb(0.07, 0.07, 0.08); cr.fill_preserve()
+    cr.set_source(vgrad(cr, my - mh / 2, my + mh / 2, [(0, (0.02, 0.02, 0.02)), (1, (0.16, 0.14, 0.15))])); cr.fill_preserve()
     cr.save(); cr.clip()
     if mo > 0.15:
         cr.set_source_rgb(0.85, 0.25, 0.3); ellipse(cr, 0, my + mh / 2, mw * 0.3, mh * 0.45); cr.fill()
@@ -563,7 +615,8 @@ def build(ep_path, out_path=None, still=None):
             effects.append((cur, s, ln["sfx_before"]))
             cur += len(s) / audio.SR * ln.get("sfx_overlap", 0.7)
         c = CAST[ln["who"]]
-        speech = audio.tts(ln["text"], c["voice"], round(ln.get("speed", c["speed"]) * ENERGY_SPEED, 3))
+        speech = audio.tts(ln["text"], c["voice"], round(ln.get("speed", c["speed"]) * ENERGY_SPEED, 3),
+                           emotion=ln.get("emotion", "neutral"), pitch=c.get("pitch", 0.0))
         dur = len(speech) / audio.SR
         L = dict(ln, start=cur, end=cur + dur, audio=speech, env=audio.envelope(speech, FPS))
         L["timing"] = word_timing(ln["text"], cur + 0.03, dur - 0.08)
@@ -583,6 +636,12 @@ def build(ep_path, out_path=None, still=None):
         i = int(L["start"] * audio.SR); voice[i:i + len(L["audio"])] += L["audio"][:n - i]
     for at, s, _ in effects:
         i = int(at * audio.SR); fx[i:i + len(s)] += s[:n - i]
+    def _delay(x, ms, g):
+        d = int(audio.SR * ms / 1000)
+        y = np.zeros_like(x); y[d:] = x[:-d] * g
+        return y
+    room = _delay(voice, 19, 0.10) + _delay(voice, 37, 0.07) + _delay(voice, 61, 0.04)
+    voice = voice + np.convolve(room, np.ones(6) / 6, mode="same").astype(np.float32)
     mus = audio.music(total, seed=ep.get("music_seed", 7), mood=ep.get("music", "funky"))
     talk = (np.abs(voice) > 0.02).astype(np.float32)
     talk = np.convolve(talk, np.ones(int(0.25 * audio.SR)) / (0.25 * audio.SR), mode="same")
@@ -595,9 +654,20 @@ def build(ep_path, out_path=None, still=None):
     # ---------- visuals setup
     bgs = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     BACKGROUNDS[ep["scene"]](cairo.Context(bgs), np.random.default_rng(3))
+    # depth of field: soften the background so the cars read as closer
+    import cv2
+    bgs.flush()
+    arr = np.ndarray((H, W, 4), np.uint8, buffer=bgs.get_data())
+    small = cv2.resize(arr, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    small = cv2.GaussianBlur(small, (0, 0), 1.6)
+    big = cv2.resize(small, (W, H), interpolation=cv2.INTER_LINEAR)
+    sharp_from = int(GROUND - 260)  # keep the floor near the cars crisp
+    blend = np.clip((np.arange(H) - (sharp_from - 200)) / 200.0, 0, 1)[:, None, None]
+    arr[:] = (big * (1 - blend) + arr * blend).astype(np.uint8)
+    bgs.mark_dirty()
     k = len(cast_ids)
     xs = {1: [540], 2: [282, 798], 3: [185, 540, 895]}[k]
-    sizes = {1: 600, 2: 490, 3: 340}[k]
+    sizes = {1: 600, 2: 490, 3: 320}[k]
     pos = {cid: xs[i] for i, cid in enumerate(cast_ids)}
     emo = {cid: ep.get("start_emotions", {}).get(cid, "neutral") for cid in cast_ids}
     blink_next = {cid: rng.uniform(1, 4) for cid in cast_ids}
@@ -631,7 +701,12 @@ def build(ep_path, out_path=None, still=None):
                 active = L
         if still is not None and f != frames[0]:
             continue
+        # slow camera drift: background moves less than the cars (parallax)
+        cam_x = math.sin(t * 0.45) * (14 if k < 3 else 7)
+        cr.save()
+        cr.translate(W / 2, H / 2); cr.scale(1.04, 1.04); cr.translate(-W / 2 + cam_x * 0.35, -H / 2)
         cr.set_source_surface(bgs); cr.paint()
+        cr.restore()
         if ep["scene"] == "car_wash":
             draw_brushes(cr, t)
         sx = sy = 0
@@ -643,9 +718,9 @@ def build(ep_path, out_path=None, still=None):
         if active:
             dt = t - active["start"]
             big = active.get("emotion") in ("shocked", "panic", "angry")
-            target = 1.10 if big else 1.045
+            target = (1.10 if big else 1.045) if k < 3 else (1.05 if big else 1.02)
             zoom = 1 + (target - 1) * min(1, dt / 0.12) if dt < 0.12 else target - (target - 1) * min(1, (dt - 0.12) / 1.5) * 0.6
-        cr.save(); cr.translate(sx, sy)
+        cr.save(); cr.translate(sx + cam_x, sy)
         cr.translate(W / 2, GROUND - 250); cr.scale(zoom, zoom); cr.translate(-W / 2, -(GROUND - 250))
         speaker = active["who"] if active else None
         for cid in cast_ids:

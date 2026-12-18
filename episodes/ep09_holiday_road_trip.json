@@ -1,0 +1,71 @@
+{
+ "title": "A minivan, a Ram and a Tesla plan a Christmas road trip",
+ "scene": "street",
+ "cast": [
+  "dave",
+  "brenda",
+  "volt"
+ ],
+ "music": "bouncy",
+ "music_seed": 99,
+ "start_emotions": {
+  "brenda": "panic"
+ },
+ "lines": [
+  {
+   "who": "brenda",
+   "emotion": "panic",
+   "text": "Okay, everybody! Christmas road trip! Eight hours to Grandma's! Nobody touch anything!"
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "I've got the luggage! Four suitcases, two coolers, and a tree on the roof!",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "brenda",
+   "emotion": "shocked",
+   "text": "Dave. That's my neighbor's tree."
+  },
+  {
+   "who": "dave",
+   "emotion": "smug",
+   "text": "It's ours now. Merry Christmas."
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "And I planned the route! Only six charging stops!",
+   "sfx_before": "chime"
+  },
+  {
+   "who": "brenda",
+   "emotion": "shocked",
+   "text": "Six?! For an eight hour drive?!"
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Each one is only forty minutes. It's basically a spa day!"
+  },
+  {
+   "who": "dave",
+   "emotion": "angry",
+   "text": "We'll get there by New Year's, man!"
+  },
+  {
+   "who": "volt",
+   "emotion": "happy",
+   "text": "Good news! Charging stop number three has a gift shop!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Perfect. Grandma's getting beef jerky and a phone charger. Again.",
+   "react": {
+    "dave": "happy"
+   }
+  }
+ ]
+}

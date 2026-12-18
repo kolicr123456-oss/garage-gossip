@@ -1,0 +1,70 @@
+{
+ "title": "Christmas Eve mall parking: Ram vs WRX vs minivan mom",
+ "scene": "parking_lot",
+ "cast": [
+  "dave",
+  "turbo",
+  "brenda"
+ ],
+ "music": "funky",
+ "music_seed": 1212,
+ "lines": [
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "Christmas Eve at the mall! I spotted a parking space! Watch and learn!",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Dave, that's a compact spot! You're a building!"
+  },
+  {
+   "who": "dave",
+   "emotion": "angry",
+   "text": "I'll make it fit!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Sweetie, I've been circling this lot since Tuesday."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Since Tuesday?!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "My kids have had two birthdays in the back seat."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Wait! Someone's leaving! Front row! Go go go!",
+   "sfx_before": "beep"
+  },
+  {
+   "who": "brenda",
+   "emotion": "angry",
+   "text": "Out of my way, boys! I have coupons and nothing to lose!",
+   "sfx_after": "screech"
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "She parked in it sideways."
+  },
+  {
+   "who": "brenda",
+   "emotion": "happy",
+   "text": "Merry Christmas, boys!",
+   "react": {
+    "turbo": "shocked",
+    "dave": "sad"
+   }
+  }
+ ]
+}

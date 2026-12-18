@@ -38,3 +38,9 @@ YouTube demonetizes "generic, repetitive or template-based" channels. Protect yo
 - Let characters develop: running gags (Gary the mushroom, Brenda's goat, Rusty's zip ties).
 - Read comments and write episodes from what viewers ask for. That's your human input.
 - Add a new scene or character every few weeks.
+
+## Voices and look (v2)
+- Voices in cast.py can be blends: `"am_michael*0.7+am_fenrir*0.3"`, plus a `pitch` in semitones.
+- Each line's `emotion` also shapes delivery (pitch and speed), and excited lines get extra energy.
+  Write excited lines with "!" and interjections ("Wait!", "Bro!", "Oh no!") for the liveliest read.
+- Cars use 3D shading (glossy bodies, tyres, soft shadows); backgrounds have depth blur and camera parallax.

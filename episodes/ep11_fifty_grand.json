@@ -1,0 +1,58 @@
+{
+ "title": "A WRX learns what new cars cost from a $800 Corolla",
+ "scene": "garage",
+ "cast": [
+  "turbo",
+  "rusty"
+ ],
+ "music": "sneaky",
+ "music_seed": 1111,
+ "start_emotions": {
+  "turbo": "shocked"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Rusty! The average new car costs about fifty thousand dollars now!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Fifty grand? I was eight hundred bucks. At a garage sale."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Eight hundred?!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "Came with a lawnmower and a ceramic frog. Great deal."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "My owner is paying seven percent interest on me! For seven years!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "My owner pays me in compliments. And sometimes a quart of oil."
+  },
+  {
+   "who": "turbo",
+   "emotion": "sad",
+   "text": "By the time he pays me off, I'll be a classic."
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Kid. By the time he pays you off, he'll be a classic.",
+   "react": {
+    "turbo": "dead"
+   }
+  }
+ ]
+}
