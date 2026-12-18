@@ -1,0 +1,66 @@
+{
+ "title": "A Tesla's first trip through the car wash",
+ "scene": "car_wash",
+ "cast": [
+  "brenda",
+  "volt"
+ ],
+ "music": "bouncy",
+ "music_seed": 66,
+ "start_emotions": {
+  "volt": "panic"
+ },
+ "lines": [
+  {
+   "who": "volt",
+   "emotion": "panic",
+   "text": "This is my first car wash. I turned on car wash mode. My sensors are still freaking out."
+  },
+  {
+   "who": "brenda",
+   "emotion": "neutral",
+   "text": "Honey, fold your mirrors and think happy thoughts."
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "text": "Why is that brush spinning so fast?"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "That brush has seen things. I once came out with someone else's kid's shoe in my wheel well."
+  },
+  {
+   "who": "volt",
+   "emotion": "panic",
+   "text": "Warning. Object detected. Object detected. Object detected!",
+   "sfx_before": "spray"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "That's soap, sweetie."
+  },
+  {
+   "who": "volt",
+   "emotion": "panic",
+   "text": "Activating emergency braking!",
+   "sfx_after": "screech"
+  },
+  {
+   "who": "brenda",
+   "emotion": "shocked",
+   "text": "In the car wash?! Oh no. Now the whole line is backed up.",
+   "sfx_after": "horn"
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "This is exactly why I don't wash. The dirt is structural.",
+   "react": {
+    "volt": "sad"
+   }
+  }
+ ]
+}

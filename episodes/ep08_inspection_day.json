@@ -1,0 +1,74 @@
+{
+ "title": "When a 300k mile Corolla goes in for inspection",
+ "scene": "garage",
+ "cast": [
+  "rusty",
+  "dave"
+ ],
+ "music": "sneaky",
+ "music_seed": 88,
+ "start_emotions": {
+  "rusty": "panic"
+ },
+ "lines": [
+  {
+   "who": "rusty",
+   "emotion": "panic",
+   "text": "Okay. Inspection day. Act natural. If he asks about my brakes, they're vintage."
+  },
+  {
+   "who": "dave",
+   "emotion": "tired",
+   "text": "Rusty. Your bumper is held on with a zip tie."
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "Three zip ties. That's called redundancy."
+  },
+  {
+   "who": "dave",
+   "emotion": "neutral",
+   "text": "Your door only opens from the inside."
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "That's a security feature."
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "There's a mushroom growing in your trunk."
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "His name is Gary. He pays no rent."
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Alright. I checked everything. Somehow, you passed."
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "I'm a Corolla. I'm immortal. I will outlive the sun.",
+   "sfx_after": "thud",
+   "react": {
+    "dave": "shocked"
+   }
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "Your bumper just fell off."
+  },
+  {
+   "who": "rusty",
+   "emotion": "tired",
+   "text": "Got a fourth zip tie?"
+  }
+ ]
+}

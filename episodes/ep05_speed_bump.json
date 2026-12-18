@@ -1,0 +1,65 @@
+{
+ "title": "Lowered WRX vs a three inch speed bump",
+ "scene": "street",
+ "props": [
+  "speedbump"
+ ],
+ "cast": [
+  "turbo",
+  "dave"
+ ],
+ "music": "sneaky",
+ "music_seed": 55,
+ "start_emotions": {
+  "turbo": "panic"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Nobody move. There's a speed bump."
+  },
+  {
+   "who": "dave",
+   "emotion": "tired",
+   "text": "Bro. It's like three inches tall."
+  },
+  {
+   "who": "turbo",
+   "emotion": "angry",
+   "text": "I'm a lowered WRX, Dave. I have two inches of ground clearance. That's not a speed bump. That's a wall."
+  },
+  {
+   "who": "dave",
+   "emotion": "neutral",
+   "text": "Just go slow."
+  },
+  {
+   "who": "turbo",
+   "emotion": "proud",
+   "text": "No, no. I'm going diagonal. Diagonal is the way."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Aaah! My front lip! My beautiful front lip!",
+   "sfx_before": "scrape",
+   "sfx_overlap": 0.8
+  },
+  {
+   "who": "dave",
+   "emotion": "smug",
+   "text": "Man, I'm a Ram. I drove over a shopping cart this morning. Didn't even feel it."
+  },
+  {
+   "who": "turbo",
+   "emotion": "angry",
+   "text": "That's because you have no feelings, Dave!"
+  },
+  {
+   "who": "dave",
+   "emotion": "happy",
+   "text": "I have feelings. They're just six inches higher than yours."
+  }
+ ]
+}

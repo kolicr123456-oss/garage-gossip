@@ -1,0 +1,68 @@
+{
+ "title": "A Ram, a Tesla and an Odyssey walk into a gas station",
+ "scene": "gas_station",
+ "cast": [
+  "dave",
+  "volt",
+  "brenda"
+ ],
+ "music": "funky",
+ "music_seed": 77,
+ "lines": [
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "One hundred forty dollars. To fill up. Once.",
+   "sfx_before": "chime"
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "I'm a Tesla. I charged for eleven dollars."
+  },
+  {
+   "who": "dave",
+   "emotion": "angry",
+   "text": "Oh yeah? How long did that take?"
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "Forty minutes."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "In forty minutes I drove to three practices, two birthday parties, and forgot one kid at the library."
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "You forgot a kid?"
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "I went back. Eventually. He read four books. He's smarter now."
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "Also, I have regenerative braking. Every time I stop, I make my own energy."
+  },
+  {
+   "who": "dave",
+   "emotion": "sad",
+   "text": "Every time I stop, I spend twelve dollars."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Every time I stop, somebody yells, I have to pee.",
+   "react": {
+    "volt": "happy",
+    "dave": "happy"
+   }
+  }
+ ]
+}

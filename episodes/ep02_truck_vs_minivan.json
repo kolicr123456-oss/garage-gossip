@@ -1,0 +1,79 @@
+{
+ "title": "Lifted Ram tries to flex on a Honda Odyssey mom",
+ "scene": "street",
+ "cast": [
+  "dave",
+  "brenda"
+ ],
+ "music": "bouncy",
+ "music_seed": 22,
+ "start_emotions": {
+  "brenda": "tired"
+ },
+ "lines": [
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "Check it out. Lifted Ram. Six inch lift. Thirty five inch tires. Full send.",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Cute. I'm an Odyssey, sweetie. What do you haul?"
+  },
+  {
+   "who": "dave",
+   "emotion": "smug",
+   "text": "Vibes. Mostly."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Today I hauled three kids, a soccer team, a Christmas tree, and a goat."
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "A goat?!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "angry",
+   "text": "Don't ask about the goat."
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "My bed has never touched dirt. I have a bed liner for my bed liner."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "My floor has seven years of crushed cereal in it. At this point, it's load bearing."
+  },
+  {
+   "who": "dave",
+   "emotion": "smug",
+   "text": "Well, I can go off road."
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "Sweetie, you parked on the grass at the grocery store and needed a tow."
+  },
+  {
+   "who": "dave",
+   "emotion": "angry",
+   "text": "The grass was wet, Brenda!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "happy",
+   "text": "Mm hm. Come on, I'll drive you home. The goat saved you a seat.",
+   "react": {
+    "dave": "shocked"
+   }
+  }
+ ]
+}

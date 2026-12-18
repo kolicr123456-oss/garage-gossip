@@ -1,0 +1,70 @@
+{
+ "title": "Tesla vs 300k mile Corolla on a freezing morning",
+ "scene": "snow_lot",
+ "cast": [
+  "rusty",
+  "volt"
+ ],
+ "music": "winter",
+ "music_seed": 44,
+ "start_emotions": {
+  "rusty": "tired"
+ },
+ "lines": [
+  {
+   "who": "rusty",
+   "emotion": "tired",
+   "text": "Come on, sweetheart. Come on. Not today.",
+   "sfx_before": "crank",
+   "sfx_overlap": 1.0
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "I preheated my cabin from the Tesla app. Twenty minutes ago. From bed."
+  },
+  {
+   "who": "rusty",
+   "emotion": "tired",
+   "text": "Good for you. My heater has two settings. Off, and smells like burning crayons."
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "Let's check my range for today.",
+   "sfx_before": "chime"
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "text": "Wait. I had three hundred miles last night."
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "How many now?"
+  },
+  {
+   "who": "volt",
+   "emotion": "sad",
+   "text": "One hundred eighty. The cold ate my miles."
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Ha! First try!",
+   "sfx_before": "start",
+   "sfx_overlap": 0.9
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "That was your ninth try."
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "First try today."
+  }
+ ]
+}

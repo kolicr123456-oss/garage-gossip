@@ -1,0 +1,80 @@
+{
+ "title": "When a WRX gets its first check engine light",
+ "scene": "garage",
+ "cast": [
+  "turbo",
+  "rusty"
+ ],
+ "music": "sneaky",
+ "music_seed": 33,
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Guys. Guys! A little orange engine just appeared on my dashboard.",
+   "sfx_before": "beep"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Oh, the check engine light? I'm a Corolla. Mine's been on since twenty eleven. It's decorative."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "And you never checked the engine?!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "Didn't want to know. Ignorance is horsepower."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "What if it's the turbo? What if it's the transmission? What if I'm dying?"
+  },
+  {
+   "who": "rusty",
+   "emotion": "tired",
+   "text": "Kid, you're a Subaru. You're fine. Probably."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Probably?!"
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Alright, ran the diagnostic. Your gas cap was loose."
+  },
+  {
+   "who": "turbo",
+   "emotion": "happy",
+   "text": "Oh! Oh, thank goodness."
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "That'll be one hundred eighty bucks for the diagnostic."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "One hundred eighty dollars for a gas cap?!",
+   "sfx_after": "stall",
+   "react": {
+    "rusty": "smug"
+   }
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "And that, kid, is why I just leave the light on.",
+   "react": {
+    "turbo": "dead"
+   }
+  }
+ ]
+}

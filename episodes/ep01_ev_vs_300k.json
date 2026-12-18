@@ -1,0 +1,75 @@
+{
+ "title": "When a Tesla parks next to a 300k mile Corolla",
+ "scene": "parking_lot",
+ "cast": [
+  "rusty",
+  "volt"
+ ],
+ "music": "funky",
+ "music_seed": 11,
+ "start_emotions": {
+  "volt": "smug"
+ },
+ "lines": [
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Oh. Hey. Sorry, my cameras usually filter out legacy hardware."
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Morning, kid. Nice paint. Are you a car or a phone case?"
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "I'm a Tesla. I go zero to sixty in two point nine seconds."
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "Cute. I'm a two thousand three Corolla. I go zero to sixty in... eventually."
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "I get over the air software updates."
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "I get over the air bird droppings. Same idea."
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "I have a seventeen inch touchscreen."
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "I have a mixtape stuck in my deck since two thousand six. It's labeled do not eject. We've made peace."
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "sfx_before": "powerdown",
+   "text": "Wait. Why is my screen black? Hello? Hello?!",
+   "react": {
+    "rusty": "smug"
+   }
+  },
+  {
+   "who": "volt",
+   "emotion": "dead",
+   "sfx_before": "beep",
+   "text": "Installing update one of forty seven. Estimated time, four hours."
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Take your time, kid. I've been parked here since two thousand three."
+  }
+ ]
+}
