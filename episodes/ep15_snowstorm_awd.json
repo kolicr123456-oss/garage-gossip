@@ -1,0 +1,102 @@
+{
+  "title": "A lifted Ram and a WRX vs the Christmas snowstorm",
+  "scene": "snow_lot",
+  "cast": [
+    "turbo",
+    "dave",
+    "rusty"
+  ],
+  "wear": {
+    "turbo": [
+      "snowcap",
+      "snowpile"
+    ],
+    "dave": [
+      "snowcap"
+    ],
+    "rusty": [
+      "snowcap"
+    ]
+  },
+  "music": "winter",
+  "music_seed": 1515,
+  "start_emotions": {
+    "turbo": "happy",
+    "dave": "smug",
+    "rusty": "tired"
+  },
+  "lines": [
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Guys! A huge snowstorm is hitting thirty five states! This is my moment!"
+    },
+    {
+      "who": "turbo",
+      "emotion": "proud",
+      "text": "Dave! I'm a Subaru! All wheel drive! Snow is my homeland!"
+    },
+    {
+      "who": "dave",
+      "emotion": "proud",
+      "text": "Please. I'm a lifted Ram. Watch and learn!",
+      "sfx_after": "rev"
+    },
+    {
+      "who": "dave",
+      "emotion": "panic",
+      "text": "Wait! Why am I spinning?! Why am I sideways?!",
+      "sfx_before": "screech",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "Dave. Did you ever actually buy four wheel drive?"
+    },
+    {
+      "who": "dave",
+      "emotion": "sad",
+      "text": "It was optional! I spent it on the lift!"
+    },
+    {
+      "who": "turbo",
+      "emotion": "proud",
+      "text": "Amateurs. Launch control, engaged!",
+      "sfx_after": "rev"
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "Small problem. I'm two inches tall. I'm not driving through the snow. I'm pushing it!",
+      "sfx_before": "scrape",
+      "react": {
+        "rusty": "happy"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Hey, kid plowed the whole lot! Thanks, Turbo. See ya at dinner.",
+      "sfx_after": "start",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "joe",
+      "emotion": "happy",
+      "text": "Hey, WRX! City pays fifty bucks a lot. You start tomorrow, five a.m.",
+      "react": {
+        "turbo": "dead"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "dead",
+      "text": "I'm a forty thousand dollar shovel."
+    }
+  ]
+}

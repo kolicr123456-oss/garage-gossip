@@ -481,6 +481,38 @@ def draw_car(cr, c, x, ground, size, st):
     cr.restore()
     cr.set_source_rgb(*shade(col, 0.35)); cr.set_line_width(0.01)
     rrect(cr, -mw / 2, my - mh / 2, mw, mh, min(0.03, mh / 2)); cr.stroke()
+    # ------- per-episode accessories ("wear" in the episode file)
+    rt = btop - ch
+    if "snowcap" in ex:
+        cr.set_source_rgb(0.97, 0.98, 1.0)
+        cr.move_to(-cwt / 2 - 0.02, rt + 0.015)
+        cr.curve_to(-cwt / 2, rt - 0.07, -0.05, rt - 0.09, 0.02, rt - 0.075)
+        cr.curve_to(0.12, rt - 0.10, cwt / 2 + 0.02, rt - 0.06, cwt / 2 + 0.02, rt + 0.015)
+        cr.close_path(); cr.fill_preserve()
+        cr.set_source_rgba(0.6, 0.7, 0.85, 0.6); cr.set_line_width(0.008); cr.stroke()
+    if "snowpile" in ex:
+        cr.move_to(-0.62, 0.005)
+        cr.curve_to(-0.55, -0.14, -0.30, -0.17, -0.10, -0.15)
+        cr.curve_to(0.10, -0.19, 0.40, -0.15, 0.62, 0.005)
+        cr.close_path()
+        cr.set_source(vgrad(cr, -0.19, 0.0, [(0, (1, 1, 1)), (1, (0.80, 0.86, 0.95))])); cr.fill_preserve()
+        cr.set_source_rgba(0.55, 0.65, 0.80, 0.7); cr.set_line_width(0.01); cr.stroke()
+    if "bow" in ex:
+        red, dred = (0.86, 0.08, 0.12), (0.55, 0.03, 0.06)
+        cr.set_source(vgrad(cr, rt, btop, [(0, red), (1, dred)]))
+        cr.rectangle(-0.035, rt, 0.07, btop - rt + 0.01); cr.fill()
+        by = rt - 0.01
+        for sx in (-1, 1):  # loops
+            cr.move_to(0, by)
+            cr.curve_to(sx * 0.10, by - 0.20, sx * 0.26, by - 0.12, sx * 0.20, by - 0.02)
+            cr.curve_to(sx * 0.16, by + 0.03, sx * 0.06, by + 0.01, 0, by)
+            cr.set_source(vgrad(cr, by - 0.18, by + 0.03, [(0, shade(red, 1.25)), (1, dred)])); cr.fill_preserve()
+            cr.set_source_rgb(*shade(dred, 0.7)); cr.set_line_width(0.01); cr.stroke()
+            cr.move_to(sx * 0.02, by + 0.01)  # tails
+            cr.line_to(sx * 0.13, by + 0.10); cr.line_to(sx * 0.09, by + 0.12); cr.line_to(sx * 0.0, by + 0.03)
+            cr.close_path(); cr.set_source_rgb(*red); cr.fill()
+        cr.set_source_rgb(*shade(red, 0.9)); ellipse(cr, 0, by - 0.005, 0.045, 0.035); cr.fill()
+        cr.set_source_rgba(1, 1, 1, 0.45); ellipse(cr, -0.012, by - 0.018, 0.015, 0.01); cr.fill()
     cr.restore()
 
 
@@ -669,6 +701,8 @@ def build(ep_path, out_path=None, still=None):
     xs = {1: [540], 2: [282, 798], 3: [185, 540, 895]}[k]
     sizes = {1: 600, 2: 490, 3: 320}[k]
     pos = {cid: xs[i] for i, cid in enumerate(cast_ids)}
+    # optional per-episode accessories, e.g. "wear": {"rusty": ["bow"]}  (bow, snowcap, snowpile)
+    specs = {cid: dict(CAST[cid], extras=CAST[cid]["extras"] + ep.get("wear", {}).get(cid, [])) for cid in cast_ids}
     emo = {cid: ep.get("start_emotions", {}).get(cid, "neutral") for cid in cast_ids}
     blink_next = {cid: rng.uniform(1, 4) for cid in cast_ids}
     snow = rng.uniform(0, 1, (140, 3))
@@ -724,7 +758,7 @@ def build(ep_path, out_path=None, still=None):
         cr.translate(W / 2, GROUND - 250); cr.scale(zoom, zoom); cr.translate(-W / 2, -(GROUND - 250))
         speaker = active["who"] if active else None
         for cid in cast_ids:
-            c = CAST[cid]
+            c = specs[cid]
             if t > blink_next[cid] + 0.13:
                 blink_next[cid] = t + rng.uniform(2, 5)
             blink = 1.0 if blink_next[cid] <= t <= blink_next[cid] + 0.12 else 0.0

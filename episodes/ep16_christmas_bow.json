@@ -1,0 +1,83 @@
+{
+  "title": "Christmas morning: whose car has the giant red bow?",
+  "scene": "street",
+  "cast": [
+    "brenda",
+    "rusty",
+    "volt"
+  ],
+  "wear": {
+    "rusty": [
+      "bow"
+    ]
+  },
+  "music": "bouncy",
+  "music_seed": 1616,
+  "start_emotions": {
+    "brenda": "shocked",
+    "rusty": "happy",
+    "volt": "smug"
+  },
+  "lines": [
+    {
+      "who": "brenda",
+      "emotion": "shocked",
+      "text": "Everybody wake up! There's a car in the driveway with a giant red bow on it!"
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "It's for me, obviously. Every car commercial ends with a Tesla in a bow."
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, you've lived here two years. Your last present was a software update."
+    },
+    {
+      "who": "volt",
+      "emotion": "sad",
+      "text": "It was a very good update."
+    },
+    {
+      "who": "brenda",
+      "emotion": "panic",
+      "text": "Oh no. What if it's my replacement? Clean seats. No goat."
+    },
+    {
+      "who": "volt",
+      "emotion": "neutral",
+      "text": "Brenda, nobody could replace you. Your third row is an ecosystem."
+    },
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Morning, everybody! Merry Christmas!",
+      "sfx_before": "horn",
+      "react": {
+        "brenda": "shocked",
+        "volt": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "shocked",
+      "text": "Rusty?! Why are YOU wearing the bow?!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "I got re-gifted, sweetheart. I'm the sixteen year old's first car."
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "Three hundred thousand miles! Why give a teenager YOU?!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Top speed sixty eight. Radio's stuck on one mixtape. And Gary rides in the trunk. Best parental controls ever."
+    }
+  ]
+}

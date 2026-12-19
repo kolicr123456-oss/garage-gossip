@@ -19,6 +19,7 @@ word-by-word captions, original procedural music and sound effects. Nothing need
       "title": "Text in the top banner",
       "scene": "parking_lot | snow_lot | garage | street | car_wash | gas_station",
       "props": ["speedbump"],              (optional)
+      "wear": {"rusty": ["bow"]},          (optional) per-car accessories: bow, snowcap, snowpile
       "cast": ["rusty", "volt"],           1-3 on-screen cars, left to right
       "music": "funky | chill | sneaky | bouncy | winter",
       "music_seed": 11,                    change for a different tune
