@@ -1,0 +1,85 @@
+{
+ "title": "Cheap gas: the Ram celebrates, the Tesla panics",
+ "scene": "street",
+ "cast": [
+  "volt",
+  "dave",
+  "rusty"
+ ],
+ "music": "funky",
+ "music_seed": 1717,
+ "start_emotions": {
+  "volt": "smug",
+  "rusty": "neutral"
+ },
+ "lines": [
+  {
+   "who": "dave",
+   "emotion": "happy",
+   "text": "Boys! Cheapest Christmas gas in four years! Somebody hold my keys!",
+   "sfx_before": "rev",
+   "react": {
+    "volt": "shocked"
+   }
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "text": "Wait. Gas is cheap? Then what am I supposed to be smug about?"
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Your heated seats subscription?"
+  },
+  {
+   "who": "volt",
+   "emotion": "angry",
+   "text": "That is a premium feature, Rusty!"
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "I saved twenty eight bucks on my fill up! So I treated myself!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Let me guess. Snacks?"
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "Forty inch tires, baby! Look at me! I'm a monument!",
+   "sfx_before": "boing",
+   "react": {
+    "rusty": "shocked"
+   }
+  },
+  {
+   "who": "volt",
+   "emotion": "neutral",
+   "text": "Dave. Bigger tires burn more gas. What are you getting now, eight miles a gallon?"
+  },
+  {
+   "who": "dave",
+   "emotion": "sad",
+   "text": "Six.",
+   "pause": 0.4
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "So you saved twenty eight bucks, to spend forty more. Every week."
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Oh, I'm smug again. Thanks, Dave.",
+   "sfx_after": "chime",
+   "react": {
+    "dave": "dead"
+   }
+  }
+ ]
+}

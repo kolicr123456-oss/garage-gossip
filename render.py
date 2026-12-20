@@ -569,7 +569,7 @@ def draw_caption(cr, line, t):
     disp = [w.upper() for w, _, _ in ws]
     widths = [te(cr, d).x_advance for d in disp]
     total = sum(widths) + space * (len(disp) - 1)
-    scale = min(1.0, 960 / total) * pop
+    scale = min(min(1.0, 960 / total) * pop, 1040 / total)  # pop never pushes text off-frame
     cr.save()
     cr.translate(W / 2, CAP_Y)
     cr.scale(scale, scale)

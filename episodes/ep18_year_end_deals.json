@@ -1,0 +1,78 @@
+{
+ "title": "WRX finds out his owner is shopping year-end deals",
+ "scene": "parking_lot",
+ "cast": [
+  "turbo",
+  "brenda"
+ ],
+ "music": "sneaky",
+ "music_seed": 1818,
+ "start_emotions": {
+  "turbo": "panic",
+  "brenda": "tired"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Brenda! My owner just searched best year end car deals! He's replacing me!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Sweetie, breathe. Every owner searches that in December. Mine's done it nine years straight."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "He's at the dealership! A giant tube guy is waving at him!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "Honey, those things are just full of hot air. Like Dave."
+  },
+  {
+   "who": "turbo",
+   "emotion": "sad",
+   "text": "They're offering free floor mats! I can't compete with free floor mats!"
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Trade in quote for the WRX. Lowered. Scraped front lip. Very loud exhaust."
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Best I can do is four hundred bucks. And I keep the spoiler.",
+   "react": {
+    "turbo": "shocked"
+   }
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Four hundred?! The exhaust alone cost two grand!",
+   "sfx_before": "screech"
+  },
+  {
+   "who": "brenda",
+   "emotion": "neutral",
+   "text": "And he still owes five years of payments on you."
+  },
+  {
+   "who": "turbo",
+   "emotion": "happy",
+   "text": "Wait. So he's keeping me? He loves me!",
+   "react": {
+    "brenda": "smug"
+   }
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "No, sweetie. He can't afford to leave you. After enough years, that's what love is."
+  }
+ ]
+}
