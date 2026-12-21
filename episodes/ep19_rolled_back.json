@@ -1,0 +1,20 @@
+{
+ "title": "Lifted Ram wants MORE miles on his odometer",
+ "scene": "garage",
+ "cast": ["dave", "rusty"],
+ "music": "funky",
+ "music_seed": 1919,
+ "start_emotions": {"dave": "happy", "rusty": "tired"},
+ "lines": [
+  {"who": "dave", "emotion": "happy", "text": "Joe! Two and a half million cars might have rolled back odometers! I want in!"},
+  {"who": "rusty", "emotion": "smug", "text": "You? Dave, you have eleven hundred miles. Roll it back any further, you're still at the factory."},
+  {"who": "dave", "emotion": "proud", "text": "Not back! Forward! Make it say two hundred thousand! I want to look like I've been places!", "react": {"rusty": "shocked"}},
+  {"who": "rusty", "emotion": "shocked", "text": "Bro, you've been to a car wash and a drive thru."},
+  {"who": "joe", "emotion": "neutral", "text": "Touching an odometer is illegal, Dave. Either direction."},
+  {"who": "dave", "emotion": "sad", "text": "Fine. Rusty, how'd you get three hundred thousand? Teach me."},
+  {"who": "joe", "emotion": "neutral", "text": "Funny thing. I checked Rusty's cluster. His odometer froze in twenty fourteen.", "sfx_before": "beep", "react": {"rusty": "panic"}},
+  {"who": "joe", "emotion": "neutral", "text": "Real number's closer to five hundred thousand.", "react": {"dave": "shocked", "rusty": "panic"}},
+  {"who": "dave", "emotion": "shocked", "text": "Wait! So the oldest, most honest car in the lot... is the one hiding miles?!", "sfx_before": "screech"},
+  {"who": "rusty", "emotion": "smug", "text": "I'm not rolled back, kid. I just moisturize."}
+ ]
+}

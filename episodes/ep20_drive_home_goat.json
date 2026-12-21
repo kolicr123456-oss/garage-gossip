@@ -1,0 +1,21 @@
+{
+ "title": "Packing the car to drive home after Christmas",
+ "scene": "street",
+ "cast": ["turbo", "brenda", "volt"],
+ "music": "chill",
+ "music_seed": 2020,
+ "start_emotions": {"brenda": "tired", "volt": "smug", "turbo": "neutral"},
+ "lines": [
+  {"who": "brenda", "emotion": "tired", "text": "Christmas is over. We're driving home with three times more stuff than we brought."},
+  {"who": "volt", "emotion": "smug", "text": "Need space? I have a frunk! A trunk in the front! I'm basically a luxury storage unit!"},
+  {"who": "brenda", "emotion": "tired", "text": "Sweetie, Grandma got the kids a drum set, an inflatable pool, and a karaoke machine."},
+  {"who": "volt", "emotion": "shocked", "text": "A pool?! In December?!"},
+  {"who": "turbo", "emotion": "happy", "text": "I can take one thing! My trunk is the size of a lunch box!"},
+  {"who": "brenda", "emotion": "smug", "text": "Perfect. Take the fruitcake. It weighs more than you.", "sfx_after": "thud", "react": {"turbo": "panic"}},
+  {"who": "turbo", "emotion": "panic", "text": "Oof! My suspension! I was already low!", "sfx_before": "scrape"},
+  {"who": "volt", "emotion": "proud", "text": "Drum set is in the frunk! Done! Brenda, what's the last box?", "sfx_before": "chime"},
+  {"who": "brenda", "emotion": "neutral", "text": "Grandma's big surprise. She gives the kids the same thing every year."},
+  {"who": "volt", "emotion": "panic", "text": "Brenda. Why is the surprise chewing my seatbelt?!", "sfx_before": "boing", "react": {"turbo": "shocked"}},
+  {"who": "brenda", "emotion": "happy", "text": "Another goat! That's where the first one came from. Mine's full, so he's riding with you, sweetie."}
+ ]
+}
