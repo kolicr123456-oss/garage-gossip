@@ -1,0 +1,22 @@
+{
+ "title": "Dead battery after the freeze: who can give Dave a jump?",
+ "scene": "parking_lot",
+ "wear": {"dave": ["snowcap"], "volt": ["snowcap"], "brenda": ["snowcap"]},
+ "cast": ["dave", "volt", "brenda"],
+ "music": "sneaky",
+ "music_seed": 2121,
+ "start_emotions": {"dave": "panic", "volt": "smug", "brenda": "tired"},
+ "lines": [
+  {"who": "dave", "emotion": "panic", "text": "Nobody panic! It hit ten below last night and my battery is dead!", "sfx_before": "crank"},
+  {"who": "volt", "emotion": "smug", "text": "Amateur. I have a battery the size of a mattress. Allow me."},
+  {"who": "dave", "emotion": "happy", "text": "Yes! Clamp me up, bro!"},
+  {"who": "volt", "emotion": "neutral", "text": "Oh. Wait. My manual says I'm not supposed to jump start other cars.", "react": {"dave": "shocked"}},
+  {"who": "dave", "emotion": "angry", "text": "You're a battery with wheels! That's your whole personality!"},
+  {"who": "volt", "emotion": "smug", "text": "I'm a battery with boundaries, Dave."},
+  {"who": "brenda", "emotion": "tired", "text": "Move, boys. I keep jumper cables in the back. Between the snacks and the goat."},
+  {"who": "brenda", "emotion": "neutral", "text": "Dave, how did you even kill it?"},
+  {"who": "dave", "emotion": "proud", "text": "Left my light bar on all night. So people could see me."},
+  {"who": "volt", "emotion": "panic", "text": "Uh, Brenda? Small problem. My tiny backup battery froze. I can't even open my own doors!", "sfx_before": "powerdown", "react": {"brenda": "smug"}},
+  {"who": "brenda", "emotion": "smug", "text": "Oh, sorry, sweetie. I'm a minivan with boundaries."}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Tesla shows off its Christmas update to a 300k mile Corolla",
+ "scene": "garage",
+ "cast": ["turbo", "volt", "rusty"],
+ "music": "bouncy",
+ "music_seed": 2222,
+ "start_emotions": {"volt": "happy", "turbo": "neutral", "rusty": "neutral"},
+ "lines": [
+  {"who": "volt", "emotion": "happy", "text": "Guys! My holiday update just dropped! Santa Mode is live!", "sfx_before": "chime"},
+  {"who": "turbo", "emotion": "shocked", "text": "Wait! What does Santa Mode do?!"},
+  {"who": "volt", "emotion": "proud", "text": "My screen shows me as a sleigh! And my turn signal goes jingle jingle!"},
+  {"who": "rusty", "emotion": "neutral", "text": "My turn signal is my driver's arm. Out the window. In December."},
+  {"who": "volt", "emotion": "smug", "text": "I also got a racing game. My owner plays it with his phone. While parked."},
+  {"who": "rusty", "emotion": "shocked", "text": "So he sits in a car, to drive a fake car, on a screen, in a car?"},
+  {"who": "turbo", "emotion": "sad", "text": "I want an update too! Joe! Do I get an update?!"},
+  {"who": "joe", "emotion": "neutral", "text": "Sure, kid. New air freshener. Little pine tree. That's eight bucks."},
+  {"who": "turbo", "emotion": "happy", "text": "I smell like a forest! I've never felt so alive!", "sfx_before": "spray"},
+  {"who": "volt", "emotion": "smug", "text": "And Rusty? Let me guess. No update for you this year."},
+  {"who": "rusty", "emotion": "proud", "text": "Big one, kid. Gary had babies. Three tiny mushrooms. Installed itself. Over the trunk.", "react": {"volt": "shocked", "turbo": "shocked"}}
+ ]
+}
