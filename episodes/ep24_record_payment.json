@@ -1,0 +1,73 @@
+{
+ "title": "Lifted Ram brags about his record $855 car payment",
+ "scene": "parking_lot",
+ "cast": [
+  "dave",
+  "brenda"
+ ],
+ "music": "chill",
+ "music_seed": 2424,
+ "start_emotions": {
+  "dave": "proud",
+  "brenda": "tired"
+ },
+ "lines": [
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "Brenda! Car payments hit a record! Eight hundred fifty five a month! And my owner pays MORE!",
+   "sfx_before": "rev"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Sweetie, that's not a flex. That's a hostage situation."
+  },
+  {
+   "who": "brenda",
+   "emotion": "smug",
+   "text": "Dave, he'll be paying for that lift long after the lift falls off."
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "Worth it! My owner says he practically lives in me!"
+  },
+  {
+   "who": "brenda",
+   "emotion": "neutral",
+   "text": "Mine actually lives in me. Mattress in the third row. Crockpot in the cup holder."
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Hey, Dave. Your owner just called the shop. Asked if we install curtains."
+  },
+  {
+   "who": "dave",
+   "emotion": "shocked",
+   "text": "Curtains?! Why curtains?!"
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "He gave up his apartment. Can't afford both. He picked the truck.",
+   "react": {
+    "dave": "shocked",
+    "brenda": "happy"
+   }
+  },
+  {
+   "who": "dave",
+   "emotion": "panic",
+   "text": "He's moving in?! Brenda, I'm not a truck anymore! I'm a studio apartment!",
+   "sfx_before": "horn"
+  },
+  {
+   "who": "brenda",
+   "emotion": "happy",
+   "text": "Congrats, sweetie. And lifted, too. The realtor will call that elevated views.",
+   "pause": 0.3
+  }
+ ]
+}

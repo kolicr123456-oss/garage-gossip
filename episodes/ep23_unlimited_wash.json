@@ -1,0 +1,92 @@
+{
+ "title": "WRX joins an unlimited car wash club for New Year's",
+ "scene": "car_wash",
+ "cast": [
+  "turbo",
+  "rusty",
+  "volt"
+ ],
+ "music": "bouncy",
+ "music_seed": 2323,
+ "start_emotions": {
+  "turbo": "happy",
+  "rusty": "neutral",
+  "volt": "smug"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "happy",
+   "text": "New year, new me! I just signed up for an unlimited car wash membership!",
+   "sfx_before": "chime"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Kid. That's a gym membership. With soap."
+  },
+  {
+   "who": "turbo",
+   "emotion": "proud",
+   "text": "Every single day! In twenty twenty seven, I'm the shiniest car in town!"
+  },
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Adorable. I signed up last January. Went twice. Now I'm just a forty dollar charge."
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Wait! Why is it slapping me?! Is the brush supposed to slap me?!",
+   "sfx_before": "spray",
+   "react": {
+    "rusty": "happy",
+    "volt": "smug"
+   }
+  },
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Nope! I can't do this every day! I'm canceling! How do I cancel?!"
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Easy. Call during business hours, mail a letter, and come in person. With two witnesses.",
+   "react": {
+    "turbo": "shocked"
+   }
+  },
+  {
+   "who": "volt",
+   "emotion": "sad",
+   "text": "I'm on step three. Since March."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Wait, Rusty! You're filthy! Why are you even in line?!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "I've had the unlimited plan since two thousand nine. Never gone through once."
+  },
+  {
+   "who": "turbo",
+   "emotion": "shocked",
+   "text": "Why not?!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "neutral",
+   "text": "Gary can't swim.",
+   "pause": 0.4,
+   "react": {
+    "turbo": "dead",
+    "volt": "shocked"
+   }
+  }
+ ]
+}
