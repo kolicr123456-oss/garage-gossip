@@ -1,0 +1,82 @@
+{
+ "title": "New Year's Eve countdown: whose dashboard clock is right?",
+ "scene": "street",
+ "cast": [
+  "brenda",
+  "turbo",
+  "rusty"
+ ],
+ "music": "bouncy",
+ "music_seed": 2525,
+ "start_emotions": {
+  "brenda": "tired",
+  "turbo": "panic",
+  "rusty": "neutral"
+ },
+ "lines": [
+  {
+   "who": "turbo",
+   "emotion": "panic",
+   "text": "Guys! New Year's countdown! Whose dashboard clock do we trust?!",
+   "sfx_before": "horn"
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "Mine says eleven fifty eight. It also says it's ninety one degrees outside."
+  },
+  {
+   "who": "brenda",
+   "emotion": "tired",
+   "text": "In December. I stopped asking questions, sweetie. Same as with the goat."
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "Mine's an hour behind. Been that way since daylight saving, two thousand four."
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "Half the year I'm right, kid. That's better than the weather guy."
+  },
+  {
+   "who": "turbo",
+   "emotion": "happy",
+   "text": "Okay! Brenda time! Ten! Nine! Eight! Seven!",
+   "react": {
+    "brenda": "happy"
+   }
+  },
+  {
+   "who": "joe",
+   "emotion": "neutral",
+   "text": "Guys. It's twelve twenty. You missed midnight.",
+   "sfx_before": "thud",
+   "react": {
+    "turbo": "shocked",
+    "brenda": "shocked"
+   }
+  },
+  {
+   "who": "turbo",
+   "emotion": "sad",
+   "text": "We missed it?! My first New Year's as a car!",
+   "sfx_after": "powerdown"
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Relax, kid. My clock says eleven twenty. Midnight's still coming.",
+   "react": {
+    "turbo": "happy"
+   }
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "Stick with me. Two midnights every New Year since two thousand four.",
+   "sfx_after": "horn"
+  }
+ ]
+}

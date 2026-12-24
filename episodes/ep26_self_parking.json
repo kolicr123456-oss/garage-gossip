@@ -1,0 +1,80 @@
+{
+ "title": "Tesla shows off self parking to a 300k mile Corolla",
+ "scene": "parking_lot",
+ "cast": [
+  "dave",
+  "volt",
+  "rusty"
+ ],
+ "music": "funky",
+ "music_seed": 2626,
+ "start_emotions": {
+  "dave": "neutral",
+  "volt": "smug",
+  "rusty": "neutral"
+ },
+ "lines": [
+  {
+   "who": "volt",
+   "emotion": "smug",
+   "text": "Watch this. My owner gets out, and I park myself. No human required.",
+   "sfx_before": "chime"
+  },
+  {
+   "who": "volt",
+   "emotion": "proud",
+   "text": "Tesla's app just showed robotaxis that park themselves. I'm basically a butler."
+  },
+  {
+   "who": "volt",
+   "emotion": "panic",
+   "text": "Self parking, engaged! Wait. Why does every single spot have a shopping cart in it?!",
+   "sfx_after": "beep",
+   "react": {
+    "dave": "happy"
+   },
+   "sfx_before": "beep"
+  },
+  {
+   "who": "dave",
+   "emotion": "proud",
+   "text": "I park myself too! Across two spots! So nobody dings me!"
+  },
+  {
+   "who": "volt",
+   "emotion": "angry",
+   "text": "Dave, that's not parking. That's a land grab."
+  },
+  {
+   "who": "rusty",
+   "emotion": "smug",
+   "text": "Amateurs. My owner gets out, I park myself all the time."
+  },
+  {
+   "who": "volt",
+   "emotion": "shocked",
+   "text": "You?! You don't even have power windows!"
+  },
+  {
+   "who": "rusty",
+   "emotion": "proud",
+   "text": "Don't need 'em. Parking brake's been broken since two thousand twelve.",
+   "sfx_after": "screech",
+   "react": {
+    "volt": "shocked",
+    "dave": "shocked"
+   }
+  },
+  {
+   "who": "joe",
+   "emotion": "angry",
+   "text": "Hey! Whose Corolla just rolled into the car wash?!",
+   "sfx_before": "spray"
+  },
+  {
+   "who": "rusty",
+   "emotion": "happy",
+   "text": "Self parking, and self washing. Poor Gary can't swim."
+  }
+ ]
+}
