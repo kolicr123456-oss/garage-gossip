@@ -303,6 +303,9 @@ def draw_car(cr, c, x, ground, size, st):
             yy = -wh + 0.02 + k * (wh - 0.02) / 5.5
             cr.move_to(wx - ww / 2, yy); cr.line_to(wx + ww / 2, yy + 0.012); cr.stroke()
         cr.restore()
+        if "donut" in ex and sx == 1:  # skinny temporary spare on the front wheel, bright yellow stripe
+            cr.set_source_rgb(0.75, 0.76, 0.78); rrect(cr, wx - ww * 0.28, -wh * 0.78, ww * 0.56, wh * 0.30, 0.02); cr.fill()
+            cr.set_source_rgb(1.0, 0.82, 0.1); cr.rectangle(wx - ww * 0.30, -wh * 0.50, ww * 0.60, wh * 0.10); cr.fill()
     if lift > 0.15:  # lifted suspension bits
         cr.set_source_rgb(0.9, 0.25, 0.15)
         for sx in (-1, 1):
@@ -348,6 +351,8 @@ def draw_car(cr, c, x, ground, size, st):
     g = cairo.LinearGradient(0, gtop, 0, gbot)
     g.add_color_stop_rgba(0.6, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.35)
     cr.set_source(g); cr.paint()
+    if "tint" in ex:  # limo-dark window tint
+        cr.set_source_rgba(0.02, 0.02, 0.05, 0.62); cr.paint()
     if "babysign" in ex:
         cr.save(); cr.translate(gwb / 2 - 0.12, gbot - 0.09); cr.rotate(math.pi / 4)
         cr.set_source_rgb(1, 0.85, 0.1); cr.rectangle(-0.045, -0.045, 0.09, 0.09); cr.fill()

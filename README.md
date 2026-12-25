@@ -31,7 +31,8 @@ word-by-word captions, original procedural music and sound effects. Nothing need
     }
 Emotions: neutral smug angry shocked sad happy panic tired dead proud
 SFX: rev horn crank start stall scrape screech beep boing powerdown chime spray thud
-Cast (edit in cast.py): rusty, volt, dave, brenda, turbo, joe (off-screen mechanic)
+Cast (edit in cast.py): rusty, volt, dave, brenda, turbo, al (Nissan Altima), joe (off-screen mechanic), ai (off-screen car assistant)
+Car extras: rust dent lightbar roofbar bullbar roofrack babysign spoiler stripes splitter tint donut
 
 ## Keeping it monetizable
 YouTube demonetizes "generic, repetitive or template-based" channels. Protect yourself:

@@ -37,7 +37,16 @@ CAST = {
         wheel_w=0.17, wheel_h=0.12, eye_rx=0.12, eye_ry=0.065, mouth_w=0.50,
         extras=["spoiler", "stripes", "splitter"],
     ),
+    "al": dict(
+        model="NISSAN ALTIMA", name="AL", plate="NO BLNKR", voice="am_echo*0.6+am_adam*0.4", pitch=1.0, speed=1.12,
+        color=(0.50, 0.53, 0.58), tag=(0.85, 0.15, 0.20),
+        body_h=0.28, lift=0.05, cabin_h=0.27, cabin_wb=0.82, cabin_wt=0.54,
+        wheel_w=0.16, wheel_h=0.13, eye_rx=0.115, eye_ry=0.06, mouth_w=0.44,
+        extras=["tint", "donut", "dent"],
+    ),
     # off-screen voices (caption tag only, not drawn)
+    "ai": dict(name="CAR AI", plate="", voice="bf_emma", pitch=0.5, speed=1.0,
+               tag=(0.20, 0.70, 0.90), offscreen=True),
     "joe": dict(name="MECHANIC JOE", plate="", voice="am_michael*0.5+am_eric*0.5", pitch=-2.0, speed=1.0,
                 tag=(0.35, 0.38, 0.42), offscreen=True),
 }

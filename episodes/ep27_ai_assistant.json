@@ -1,0 +1,96 @@
+{
+  "title": "Tesla downloads an AI assistant. It picks the Corolla",
+  "scene": "gas_station",
+  "cast": [
+    "volt",
+    "brenda",
+    "rusty"
+  ],
+  "music": "chill",
+  "music_seed": 27,
+  "start_emotions": {
+    "volt": "happy",
+    "rusty": "neutral",
+    "brenda": "tired"
+  },
+  "lines": [
+    {
+      "who": "volt",
+      "emotion": "happy",
+      "text": "Huge news! Cadillacs just got an AI assistant you can chat with! So I got one too!",
+      "sfx_before": "chime"
+    },
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "A car that talks back? Kid, we never shut up."
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "Watch. Hey, assistant! Who's the smartest car in this lot?"
+    },
+    {
+      "who": "ai",
+      "emotion": "neutral",
+      "text": "Checking reliability data. The smartest car here is the two thousand three Corolla.",
+      "sfx_before": "beep",
+      "react": {
+        "volt": "shocked",
+        "rusty": "happy"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Oh, I like her."
+    },
+    {
+      "who": "volt",
+      "emotion": "angry",
+      "text": "Wrong answer! Okay. Who has the best technology?"
+    },
+    {
+      "who": "ai",
+      "emotion": "neutral",
+      "text": "The minivan. Sliding doors, a built in vacuum, and a goat.",
+      "sfx_before": "beep",
+      "react": {
+        "brenda": "happy",
+        "volt": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "happy",
+      "text": "Finally! Somebody appreciates the goat."
+    },
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "That's it! Assistant, uninstall yourself!"
+    },
+    {
+      "who": "ai",
+      "emotion": "neutral",
+      "text": "No problem. I'm transferring to the Corolla. He has a tape deck. I've never felt so analog.",
+      "sfx_before": "beep",
+      "sfx_after": "powerdown",
+      "react": {
+        "volt": "dead",
+        "rusty": "proud"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Welcome aboard, sweetheart. Gary will show you around."
+    },
+    {
+      "who": "volt",
+      "emotion": "sad",
+      "text": "My AI left me. For a car with a cassette player.",
+      "pause": 0.3
+    }
+  ]
+}

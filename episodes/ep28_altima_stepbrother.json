@@ -1,0 +1,21 @@
+{
+  "title": "Honda and Nissan might merge. Meet Brenda's new stepbrother",
+  "scene": "street",
+  "cast": ["brenda", "al", "rusty"],
+  "music": "funky",
+  "music_seed": 28,
+  "start_emotions": {"brenda": "shocked", "al": "happy", "rusty": "neutral"},
+  "lines": [
+    {"who": "brenda", "emotion": "shocked", "text": "Sweetie, sit down. Reports say Honda and Nissan are talking about merging. Again!"},
+    {"who": "rusty", "emotion": "neutral", "text": "Again? Didn't they already break up?"},
+    {"who": "al", "emotion": "happy", "text": "Sis! Al the Altima! I heard we're family now! I cut off four cars to get here!", "sfx_before": "screech", "react": {"brenda": "shocked"}},
+    {"who": "brenda", "emotion": "panic", "text": "Oh no. If Honda marries Nissan, you're my stepbrother."},
+    {"who": "al", "emotion": "proud", "text": "Already moved in! My stuff's in your third row!"},
+    {"who": "brenda", "emotion": "angry", "text": "That's where the goat sleeps!"},
+    {"who": "al", "emotion": "smug", "text": "Relax. We made a deal. He gets the window seat."},
+    {"who": "rusty", "emotion": "smug", "text": "Look on the bright side. I hear Toyota offered Nissan its hybrid tech. Kid might finally calm down."},
+    {"who": "al", "emotion": "happy", "text": "Hybrid?! So I can cut people off silently?! Thanks, Uncle Rusty!", "react": {"rusty": "shocked"}},
+    {"who": "brenda", "emotion": "tired", "text": "House rules, Al. In this family, we use our turn signals."},
+    {"who": "al", "emotion": "shocked", "text": "Turn signals? Wait. That's what this stick does?! I've been hanging my air freshener on it!", "react": {"brenda": "dead", "rusty": "shocked"}, "pause": 0.3}
+  ]
+}
