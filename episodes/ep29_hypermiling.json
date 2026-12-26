@@ -1,0 +1,85 @@
+{
+  "title": "Gas hits a 25 year high, so the WRX tries hypermiling",
+  "scene": "gas_station",
+  "cast": [
+    "turbo",
+    "dave",
+    "rusty"
+  ],
+  "music": "sneaky",
+  "music_seed": 2929,
+  "start_emotions": {
+    "turbo": "panic",
+    "dave": "smug",
+    "rusty": "neutral"
+  },
+  "lines": [
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "Gas just hit the highest December price since Y2K! I'm going full hypermiler!",
+      "react": {
+        "rusty": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Y2K? Kid, I remember Y2K. I was a brochure."
+    },
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Trick one! Drafting! I tuck in behind a big truck and ride his wind for free!"
+    },
+    {
+      "who": "dave",
+      "emotion": "proud",
+      "text": "Say less, little man! Get behind me! I'm basically a wall!",
+      "sfx_before": "rev"
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Wait! Dave, you're lifted! The wind goes right under you and straight into my face!"
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "I scooted! Now I'm under you, Dave! Your oil leak is dripping on my windshield!",
+      "sfx_before": "scrape"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Hey, WRX. Your trip computer says you just got fifty miles per gallon.",
+      "react": {
+        "turbo": "happy"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Fifty?! It works! Hypermiling works!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Kid. Your bumper's been stuck on Dave's hitch since the last exit. He towed you.",
+      "sfx_before": "thud",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "dead",
+      "text": "That's why I got three miles a gallon!",
+      "sfx_after": "stall",
+      "react": {
+        "rusty": "happy"
+      },
+      "pause": 0.3
+    }
+  ]
+}

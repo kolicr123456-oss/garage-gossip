@@ -1,0 +1,21 @@
+{
+  "title": "Tesla vs the new per-mile EV fee. Minivan mom profits",
+  "scene": "snow_lot",
+  "cast": ["turbo", "volt", "brenda"],
+  "music": "bouncy",
+  "music_seed": 3030,
+  "start_emotions": {"volt": "panic", "brenda": "tired", "turbo": "neutral"},
+  "lines": [
+    {"who": "volt", "emotion": "panic", "text": "Happy New Year?! No! Starting this year, Vermont charges electric cars by the mile!", "react": {"turbo": "shocked"}},
+    {"who": "brenda", "emotion": "tired", "text": "Sweetie, it's one point four cents a mile. The goat eats more than that."},
+    {"who": "volt", "emotion": "angry", "text": "It's the principle, Brenda! I'm the car that never pays at the pump!"},
+    {"who": "turbo", "emotion": "shocked", "text": "So what are you gonna do?!"},
+    {"who": "volt", "emotion": "proud", "text": "New Year's resolution! Zero miles! Groceries, takeout, everything gets delivered to me!", "sfx_before": "chime"},
+    {"who": "turbo", "emotion": "happy", "text": "Genius! Wait. Who's delivering it?"},
+    {"who": "brenda", "emotion": "smug", "text": "Me, sweetie. His owner booked me. Twelve dollars a trip. Plus tip.", "react": {"volt": "shocked"}},
+    {"who": "volt", "emotion": "shocked", "text": "Twelve dollars?! To drive one mile?!"},
+    {"who": "brenda", "emotion": "smug", "text": "That mile would've cost you a penny and a half."},
+    {"who": "volt", "emotion": "sad", "text": "So my resolution costs eight hundred times more than the fee?", "sfx_after": "powerdown"},
+    {"who": "brenda", "emotion": "happy", "text": "Yep! I've already made forty bucks. Happy New Year, sweetie. Mommy's getting new tires!", "react": {"volt": "dead", "turbo": "shocked"}, "pause": 0.3}
+  ]
+}
