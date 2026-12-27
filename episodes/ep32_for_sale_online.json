@@ -1,0 +1,95 @@
+{
+  "title": "300k mile Corolla lists himself for sale online",
+  "scene": "street",
+  "cast": [
+    "dave",
+    "rusty",
+    "brenda"
+  ],
+  "music": "chill",
+  "music_seed": 3232,
+  "start_emotions": {
+    "dave": "happy",
+    "rusty": "neutral",
+    "brenda": "tired"
+  },
+  "lines": [
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "I put myself up for sale online. Just to see what I'm worth.",
+      "react": {
+        "brenda": "shocked",
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "A bank's buying Cars dot com for almost a billion bucks. Market's hot."
+    },
+    {
+      "who": "dave",
+      "emotion": "happy",
+      "text": "Lemme read it! Two thousand three Corolla. Ran when parked!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Honest. I was running. Then I parked."
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Minor cosmetic rust? Sweetie, your rust has rust."
+    },
+    {
+      "who": "dave",
+      "emotion": "happy",
+      "text": "Comes with mushroom. Not negotiable. No lowballers, I know what I have!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "smug",
+      "text": "And what do you have?"
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Three zip ties and a mixtape.",
+      "sfx_after": "chime"
+    },
+    {
+      "who": "dave",
+      "emotion": "shocked",
+      "text": "Bro! Somebody made an offer! Eight hundred bucks!",
+      "react": {
+        "rusty": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Eight hundred?! That's what I cost at a garage sale. Twenty years ago! Never lost a dime!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "So Dave. What are you worth?",
+      "react": {
+        "brenda": "smug"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "sad",
+      "text": "Eleven grand less than I owe.",
+      "sfx_after": "powerdown",
+      "react": {
+        "dave": "dead",
+        "brenda": "happy"
+      },
+      "pause": 0.3
+    }
+  ]
+}

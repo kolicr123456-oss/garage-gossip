@@ -1,0 +1,90 @@
+{
+  "title": "Tesla gets invited to CES. The Corolla steals the show",
+  "scene": "garage",
+  "cast": [
+    "turbo",
+    "volt",
+    "rusty"
+  ],
+  "music": "funky",
+  "music_seed": 3131,
+  "start_emotions": {
+    "volt": "proud",
+    "turbo": "neutral",
+    "rusty": "neutral"
+  },
+  "lines": [
+    {
+      "who": "volt",
+      "emotion": "proud",
+      "text": "Pack my charger! I just got invited to CES! The biggest tech show on Earth!",
+      "sfx_before": "chime",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Wait! They let cars into a gadget show?!"
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "Biggest car section ever. AI, robotaxis. I'm basically the main character."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Hey, Volt. Your booth assignment came in. Says here, EVs as energy assets."
+    },
+    {
+      "who": "volt",
+      "emotion": "happy",
+      "text": "Energy asset! I love it! What's that mean?"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "You sit in a corner, plugged in, charging everybody's phones. Four days.",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "A power strip?! I'm the main character! Not a power strip!",
+      "sfx_after": "powerdown"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Oh, and Rusty. You got in too. Retro tech exhibit.",
+      "react": {
+        "volt": "shocked",
+        "rusty": "happy"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Rusty?! Retro what?!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Working tape deck, kid. Nobody under thirty's ever seen one. I get a velvet rope."
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "And Gary's charging ten bucks a photo.",
+      "react": {
+        "volt": "dead",
+        "turbo": "happy"
+      },
+      "pause": 0.3
+    }
+  ]
+}
