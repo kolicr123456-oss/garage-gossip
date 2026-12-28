@@ -1,0 +1,103 @@
+{
+  "title": "New Year's ban on tinted plate covers. The Altima panics",
+  "scene": "parking_lot",
+  "cast": [
+    "turbo",
+    "al",
+    "brenda"
+  ],
+  "wear": {
+    "al": [
+      "platecover"
+    ]
+  },
+  "music": "sneaky",
+  "music_seed": 33,
+  "start_emotions": {
+    "turbo": "neutral",
+    "al": "panic",
+    "brenda": "tired"
+  },
+  "lines": [
+    {
+      "who": "al",
+      "emotion": "panic",
+      "text": "It's over! Starting New Year's, Hawaii fines tinted plate covers a thousand bucks!",
+      "sfx_before": "screech",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "A thousand?! Al, you've never been to Hawaii!"
+    },
+    {
+      "who": "al",
+      "emotion": "angry",
+      "text": "It's spreading, kid! Louisiana's next! They're coming for my mystery!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "What mystery, sweetie? You're a gray Altima. There are eleven of you here."
+    },
+    {
+      "who": "al",
+      "emotion": "smug",
+      "text": "Exactly. Nobody can read my plate. I cut you off, I'm gone. Like a ninja."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Alright, Al. New year, new rules. Cover's coming off."
+    },
+    {
+      "who": "al",
+      "emotion": "panic",
+      "text": "No! Not in front of everybody!",
+      "sfx_after": "scrape",
+      "wear_off": {
+        "al": [
+          "platecover"
+        ]
+      },
+      "pause": 0.3
+    },
+    {
+      "who": "turbo",
+      "emotion": "angry",
+      "text": "Wait! Your plate says No Blinker! YOU'RE the guy who cuts me off every morning?!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "angry",
+      "text": "You cut off my carpool! The goat saw everything!",
+      "react": {
+        "al": "sad"
+      }
+    },
+    {
+      "who": "al",
+      "emotion": "proud",
+      "text": "Fine! New Year's resolution! From now on, I use my turn signal!",
+      "sfx_after": "beep"
+    },
+    {
+      "who": "turbo",
+      "emotion": "tired",
+      "text": "Al. You've been blinking left for twenty minutes. You're in park."
+    },
+    {
+      "who": "al",
+      "emotion": "smug",
+      "text": "Blinking left. Never turning. Nobody knows where I'm going. Mystery's back.",
+      "react": {
+        "brenda": "dead",
+        "turbo": "shocked"
+      },
+      "pause": 0.3
+    }
+  ]
+}

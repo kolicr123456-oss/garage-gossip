@@ -19,14 +19,15 @@ word-by-word captions, original procedural music and sound effects. Nothing need
       "title": "Text in the top banner",
       "scene": "parking_lot | snow_lot | garage | street | car_wash | gas_station",
       "props": ["speedbump"],              (optional)
-      "wear": {"rusty": ["bow"]},          (optional) per-car accessories: bow, snowcap, snowpile
+      "wear": {"rusty": ["bow"]},          (optional) per-car accessories: bow, snowcap, snowpile, platecover
       "cast": ["rusty", "volt"],           1-3 on-screen cars, left to right
       "music": "funky | chill | sneaky | bouncy | winter",
       "music_seed": 11,                    change for a different tune
       "start_emotions": {"volt": "smug"},
       "lines": [
         {"who": "volt", "emotion": "smug", "text": "...",
-         "sfx_before": "rev", "sfx_after": "stall", "react": {"rusty": "shocked"}, "pause": 0.3}
+         "sfx_before": "rev", "sfx_after": "stall", "react": {"rusty": "shocked"}, "pause": 0.3,
+         "wear_off": {"rusty": ["bow"]}, "wear_on": {}}   (optional: take accessories off / put on when the line starts)
       ]
     }
 Emotions: neutral smug angry shocked sad happy panic tired dead proud

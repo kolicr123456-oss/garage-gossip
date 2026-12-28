@@ -1,0 +1,105 @@
+{
+  "title": "Lifted Ram won't clear the nor'easter snow off his roof",
+  "scene": "snow_lot",
+  "cast": [
+    "volt",
+    "dave",
+    "rusty"
+  ],
+  "wear": {
+    "dave": [
+      "snowcap"
+    ],
+    "volt": [
+      "snowcap"
+    ]
+  },
+  "music": "winter",
+  "music_seed": 34,
+  "start_emotions": {
+    "volt": "smug",
+    "dave": "proud",
+    "rusty": "neutral"
+  },
+  "lines": [
+    {
+      "who": "dave",
+      "emotion": "proud",
+      "text": "The nor'easter dumped a foot of snow on my roof! Look, boys! I'm even TALLER!"
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "Dave. Brush that off. Roof snow flies off on the highway."
+    },
+    {
+      "who": "dave",
+      "emotion": "smug",
+      "text": "No way, bro! Six inch lift plus a foot of snow! I've never been this tall!"
+    },
+    {
+      "who": "volt",
+      "emotion": "proud",
+      "text": "I don't brush anything. I'm so aerodynamic, snow just slides right off."
+    },
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "Wait. It slid onto my cameras! Autopilot unavailable!",
+      "sfx_before": "powerdown",
+      "wear_off": {
+        "volt": [
+          "snowcap"
+        ]
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "happy",
+      "text": "Alright boys, heading home! Highway time!",
+      "sfx_before": "rev"
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "Uh oh. Dave just hit seventy. His snow hat took off!",
+      "wear_off": {
+        "dave": [
+          "snowcap"
+        ]
+      },
+      "react": {
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "panic",
+      "text": "Rusty! Heads up! Giant ice block, incoming!",
+      "sfx_after": "thud",
+      "react": {
+        "rusty": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Huh. Popped my dent right out. Best body work I've had in twenty years.",
+      "wear_off": {
+        "rusty": [
+          "dent"
+        ]
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Dave, buddy. Drive in front of me again. I've got eleven more.",
+      "react": {
+        "dave": "tired",
+        "volt": "shocked"
+      },
+      "pause": 0.3
+    }
+  ]
+}

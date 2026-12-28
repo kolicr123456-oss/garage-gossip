@@ -411,6 +411,11 @@ def draw_car(cr, c, x, ground, size, st):
     s = min(1, (pw - 0.03) / max(e.width, 1e-3))
     cr.save(); cr.translate(0, btop + bh * 0.80 + ph * 0.72); cr.scale(s, 1)
     cr.move_to(-e.width / 2 - e.x_bearing, 0); cr.show_text(c["plate"]); cr.restore()
+    if "platecover" in ex:  # smoked plastic plate cover
+        cr.set_source_rgba(0.06, 0.07, 0.09, 0.93)
+        rrect(cr, -pw / 2 - 0.008, btop + bh * 0.80 - 0.008, pw + 0.016, ph + 0.016, 0.016); cr.fill()
+        cr.set_source_rgba(1, 1, 1, 0.22)
+        rrect(cr, -pw / 2, btop + bh * 0.80 - 0.002, pw * 0.55, ph * 0.28, 0.01); cr.fill()
     # ------- face
     ba, braise, lidt, lidb, pscale, mbase, _ = EMO.get(st["emo"], EMO["neutral"])
     lidt = max(lidt, st["blink"])
@@ -706,7 +711,8 @@ def build(ep_path, out_path=None, still=None):
     xs = {1: [540], 2: [282, 798], 3: [185, 540, 895]}[k]
     sizes = {1: 600, 2: 490, 3: 320}[k]
     pos = {cid: xs[i] for i, cid in enumerate(cast_ids)}
-    # optional per-episode accessories, e.g. "wear": {"rusty": ["bow"]}  (bow, snowcap, snowpile)
+    # optional per-episode accessories, e.g. "wear": {"rusty": ["bow"]}  (bow, snowcap, snowpile, platecover)
+    # a line can add/remove them mid-episode: "wear_off": {"al": ["platecover"]}, "wear_on": {...}
     specs = {cid: dict(CAST[cid], extras=CAST[cid]["extras"] + ep.get("wear", {}).get(cid, [])) for cid in cast_ids}
     emo = {cid: ep.get("start_emotions", {}).get(cid, "neutral") for cid in cast_ids}
     blink_next = {cid: rng.uniform(1, 4) for cid in cast_ids}
@@ -736,6 +742,12 @@ def build(ep_path, out_path=None, still=None):
                     emo[L["who"]] = L.get("emotion", "neutral")
                     for who, e in L.get("react", {}).items():
                         emo[who] = e
+                    for who, items in L.get("wear_off", {}).items():
+                        if who in specs:
+                            specs[who]["extras"] = [x for x in specs[who]["extras"] if x not in items]
+                    for who, items in L.get("wear_on", {}).items():
+                        if who in specs:
+                            specs[who]["extras"] = specs[who]["extras"] + list(items)
             if L["start"] <= t < L["end"] + 0.12:
                 active = L
         if still is not None and f != frames[0]:
