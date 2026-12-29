@@ -1,0 +1,20 @@
+{
+  "title": "Lifted Ram vs lane keeping assist. The Altima regrets laughing",
+  "scene": "street",
+  "cast": ["al", "dave", "brenda"],
+  "music": "funky",
+  "music_seed": 3636,
+  "start_emotions": {"al": "smug", "dave": "panic", "brenda": "tired"},
+  "lines": [
+    {"who": "dave", "emotion": "panic", "text": "Bro! Something keeps grabbing my wheel! Left! Right! Left!", "sfx_before": "boing", "react": {"brenda": "shocked"}},
+    {"who": "brenda", "emotion": "tired", "text": "That's lane keeping assist, sweetie. It keeps you between the lines."},
+    {"who": "dave", "emotion": "angry", "text": "I'm a lifted Ram! I touch both lines at once!", "sfx_after": "boing"},
+    {"who": "al", "emotion": "smug", "text": "Ha! Big guy's a pinball! Ding! Ding!"},
+    {"who": "dave", "emotion": "sad", "text": "Left line says go right. Right line says go left. It's like having divorced parents!", "sfx_after": "boing"},
+    {"who": "joe", "emotion": "neutral", "text": "Good news, Dave. It gave up on the lines. Now it just follows the car ahead."},
+    {"who": "dave", "emotion": "happy", "text": "I'm smooth! Who am I following?!", "react": {"al": "shocked"}},
+    {"who": "brenda", "emotion": "smug", "text": "The guy who keeps cutting you off, sweetie. Al.", "sfx_after": "beep"},
+    {"who": "al", "emotion": "panic", "text": "No! Every lane I cut into, a giant Ram cuts in right behind me!", "sfx_after": "screech", "react": {"dave": "proud"}},
+    {"who": "al", "emotion": "dead", "text": "I'm being tailgated by my own karma.", "react": {"brenda": "happy"}, "pause": 0.3}
+  ]
+}

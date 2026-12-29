@@ -1,0 +1,21 @@
+{
+  "title": "Tesla can't find its defroster. The Corolla has a knob",
+  "scene": "parking_lot",
+  "cast": ["turbo", "volt", "rusty"],
+  "music": "bouncy",
+  "music_seed": 3535,
+  "start_emotions": {"turbo": "neutral", "volt": "panic", "rusty": "tired"},
+  "lines": [
+    {"who": "volt", "emotion": "panic", "text": "Mayday! My windshield is totally fogged, and the defroster is hiding somewhere in my screen!", "sfx_before": "beep", "react": {"turbo": "shocked"}},
+    {"who": "rusty", "emotion": "neutral", "text": "Kid, mine's a knob. You turn it. It goes whoosh."},
+    {"who": "volt", "emotion": "panic", "text": "Settings. Climate. Comfort. Advanced comfort. Why is there a whole menu for the glovebox?!"},
+    {"who": "turbo", "emotion": "panic", "text": "Swipe faster, Volt! The fog is winning!"},
+    {"who": "volt", "emotion": "angry", "text": "I can't swipe faster! My screen is fogged up too!", "react": {"rusty": "happy"}},
+    {"who": "rusty", "emotion": "smug", "text": "Know what never fogs up? A knob."},
+    {"who": "turbo", "emotion": "happy", "text": "Wait! Carmakers are bringing real buttons back! Joe! Can Volt get one?!"},
+    {"who": "joe", "emotion": "neutral", "text": "Sure. One real button. Installed. Ninety bucks.", "sfx_after": "thud"},
+    {"who": "volt", "emotion": "happy", "text": "Yes! A real, clicky button! Turbo, press it! What does it do?!", "sfx_after": "chime"},
+    {"who": "joe", "emotion": "neutral", "text": "It opens the touchscreen.", "react": {"volt": "shocked", "turbo": "shocked"}, "pause": 0.4},
+    {"who": "volt", "emotion": "dead", "text": "Ninety dollars. For a shortcut. To the fog.", "react": {"rusty": "happy"}, "pause": 0.3}
+  ]
+}
