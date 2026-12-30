@@ -1,0 +1,100 @@
+{
+  "title": "Tesla gets its year in review. One slide exposes it",
+  "scene": "car_wash",
+  "cast": [
+    "turbo",
+    "volt",
+    "brenda"
+  ],
+  "music": "funky",
+  "music_seed": 3737,
+  "start_emotions": {
+    "volt": "happy",
+    "turbo": "neutral",
+    "brenda": "tired"
+  },
+  "lines": [
+    {
+      "who": "volt",
+      "emotion": "happy",
+      "text": "My year in review dropped! It's Spotify Wrapped, for cars!",
+      "sfx_before": "chime",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Wait! Cars get a Wrapped now?!"
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "Tesla calls it my Passport. Forty one Superchargers! Explorer badge!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, I went to one Costco three hundred times. Where's my badge?",
+      "react": {
+        "volt": "neutral"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "Joe! Do I get a Wrapped?!"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Top destination, this shop. Top song, your check engine chime.",
+      "sfx_after": "beep",
+      "react": {
+        "brenda": "smug"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "sad",
+      "text": "That's not a song! That's a cry for help!"
+    },
+    {
+      "who": "volt",
+      "emotion": "proud",
+      "text": "Amateurs. I added a music slide. My top song is something futuristic."
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "Wait. Top song... Rusty's mixtape? Through his window? Four hundred plays?!",
+      "sfx_before": "chime",
+      "react": {
+        "turbo": "shocked",
+        "brenda": "happy"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "happy",
+      "text": "Aww! You park next to Rusty every day to hear his tape!"
+    },
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "Delete that slide! Nobody can know!",
+      "sfx_after": "spray"
+    },
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Too late! It auto posted! Rusty commented. Do not eject.",
+      "react": {
+        "volt": "dead",
+        "brenda": "happy"
+      },
+      "pause": 0.3
+    }
+  ]
+}

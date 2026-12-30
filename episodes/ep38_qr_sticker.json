@@ -1,0 +1,97 @@
+{
+  "title": "Louisiana drops safety inspections. The Corolla moves",
+  "scene": "garage",
+  "cast": [
+    "dave",
+    "rusty",
+    "turbo"
+  ],
+  "music": "sneaky",
+  "music_seed": 3838,
+  "start_emotions": {
+    "rusty": "happy",
+    "dave": "neutral",
+    "turbo": "neutral"
+  },
+  "lines": [
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Boys! Louisiana just scrapped safety inspections! I'm moving to Louisiana!",
+      "sfx_before": "crank",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "No inspections?! Then who checks if cars are safe?!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Nobody, kid. Just a six dollar QR sticker on your windshield."
+    },
+    {
+      "who": "dave",
+      "emotion": "sad",
+      "text": "No! Inspection day is the only day anyone looks at my undercarriage!",
+      "react": {
+        "rusty": "neutral"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "tired",
+      "text": "Dave, it's a safety check. Not a photo shoot."
+    },
+    {
+      "who": "dave",
+      "emotion": "angry",
+      "text": "I got my underglow detailed for it, Turbo!",
+      "sfx_after": "rev"
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "Rusty, you can't drive that far! You're three zip ties and a mushroom!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Gary's coming. He's always wanted to see a swamp. Joe! Sticker me!"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "There you go. Bottom corner. Right on the duct tape.",
+      "sfx_after": "thud"
+    },
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Let me scan it! Let me scan it!",
+      "sfx_after": "beep"
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "It says... vehicle not found. Try a museum.",
+      "react": {
+        "dave": "shocked",
+        "rusty": "happy"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Finally. Some respect.",
+      "react": {
+        "turbo": "tired",
+        "dave": "happy"
+      },
+      "pause": 0.3
+    }
+  ]
+}
