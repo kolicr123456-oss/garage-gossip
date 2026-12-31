@@ -1,0 +1,94 @@
+{
+  "title": "Tesla's owner buys a second car on Amazon. It's an Altima",
+  "scene": "street",
+  "cast": [
+    "volt",
+    "brenda",
+    "al"
+  ],
+  "music": "bouncy",
+  "music_seed": 3939,
+  "start_emotions": {
+    "volt": "panic",
+    "brenda": "neutral",
+    "al": "smug"
+  },
+  "lines": [
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "Brenda! My owner just bought a second car! On Amazon!",
+      "sfx_before": "beep",
+      "react": {
+        "brenda": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "happy",
+      "text": "Ooh, fancy. They've got two hundred thousand cars on there, sweetie. What'd he pick?"
+    },
+    {
+      "who": "al",
+      "emotion": "happy",
+      "text": "Sup, roomie! Al the Altima! I cut off three cars on the way here!",
+      "sfx_before": "screech",
+      "react": {
+        "volt": "shocked"
+      }
+    },
+    {
+      "who": "volt",
+      "emotion": "angry",
+      "text": "An Altima?! Return him! Used cars get three days and three hundred miles!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, Al does three hundred miles before breakfast. Sideways."
+    },
+    {
+      "who": "al",
+      "emotion": "proud",
+      "text": "Already did! Two hundred ninety nine miles of donuts in the Costco lot!",
+      "sfx_after": "screech",
+      "react": {
+        "volt": "panic"
+      }
+    },
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "One mile left! Nobody move him! Don't even let him back out!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Too late, sweetie. He's backing out. Without looking.",
+      "sfx_after": "beep"
+    },
+    {
+      "who": "al",
+      "emotion": "smug",
+      "text": "Three hundred! Return window closed! You're stuck with me, roomie!",
+      "sfx_after": "chime",
+      "react": {
+        "volt": "dead"
+      }
+    },
+    {
+      "who": "volt",
+      "emotion": "angry",
+      "text": "Fine. One star review. Doesn't use his turn signal."
+    },
+    {
+      "who": "brenda",
+      "emotion": "smug",
+      "text": "Sweetie, that's not a review. That's the product description.",
+      "react": {
+        "al": "proud"
+      },
+      "pause": 0.3
+    }
+  ]
+}

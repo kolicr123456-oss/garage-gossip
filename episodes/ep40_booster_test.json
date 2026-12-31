@@ -1,0 +1,90 @@
+{
+  "title": "New booster seat law: Brenda's back seat takes the fit test",
+  "scene": "parking_lot",
+  "cast": [
+    "dave",
+    "brenda"
+  ],
+  "music": "chill",
+  "music_seed": 4040,
+  "start_emotions": {
+    "dave": "neutral",
+    "brenda": "panic"
+  },
+  "lines": [
+    {
+      "who": "brenda",
+      "emotion": "panic",
+      "text": "Boys! New California law! Kids eight to fifteen have to pass a seat belt test to ditch the booster!",
+      "sfx_before": "horn",
+      "react": {
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "shocked",
+      "text": "A test?! For sitting?!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Five points, sweetie. Back flat. Knees bent. Belt on the hips. Belt across the chest."
+    },
+    {
+      "who": "brenda",
+      "emotion": "sad",
+      "text": "And number five. Stays seated for the whole trip."
+    },
+    {
+      "who": "dave",
+      "emotion": "smug",
+      "text": "Easy! My owner sits in me all day! He literally lives here!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "My fourteen year old hasn't sat still since the second grade."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Alright, Brenda. I tested your back seat.",
+      "react": {
+        "brenda": "panic"
+      }
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Your son failed. He was upside down. Filming a dance video.",
+      "sfx_after": "thud",
+      "react": {
+        "brenda": "dead"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "shocked",
+      "text": "Bro! Did anybody pass?!"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "The goat. All five points. Didn't move for forty minutes.",
+      "sfx_after": "chime",
+      "react": {
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "smug",
+      "text": "Of course he sat still, sweetie. He was eating the seat belt.",
+      "react": {
+        "dave": "dead"
+      },
+      "pause": 0.3
+    }
+  ]
+}
