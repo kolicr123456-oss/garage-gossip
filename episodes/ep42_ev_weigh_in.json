@@ -1,0 +1,87 @@
+{
+  "title": "EV fees go by weight now. The Tesla tries a January diet",
+  "scene": "gas_station",
+  "cast": [
+    "dave",
+    "volt",
+    "brenda"
+  ],
+  "music": "bouncy",
+  "music_seed": 4242,
+  "start_emotions": {
+    "volt": "panic",
+    "dave": "neutral",
+    "brenda": "tired"
+  },
+  "lines": [
+    {
+      "who": "volt",
+      "emotion": "panic",
+      "text": "Emergency! I have to lose nine hundred pounds by Friday!",
+      "sfx_before": "screech",
+      "react": {
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, it's January. Everybody says that."
+    },
+    {
+      "who": "volt",
+      "emotion": "angry",
+      "text": "New Hampshire charges EVs by weight now! Over three thousand pounds costs double!"
+    },
+    {
+      "who": "dave",
+      "emotion": "proud",
+      "text": "Good thing I run on gas. I'm eight thousand pounds of pure personality."
+    },
+    {
+      "who": "volt",
+      "emotion": "proud",
+      "text": "Weight reduction protocol! Back seat, gone! Glass roof, gone! Floor mats, gone!",
+      "sfx_after": "thud",
+      "react": {
+        "brenda": "shocked"
+      }
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Okay, Volt. Scale says three thousand and one pounds.",
+      "sfx_before": "beep"
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "One pound over?! Somebody take a pound! Anything!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "happy",
+      "text": "Relax, sweetie. My goat's been in your frunk since Christmas. He's hungry."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Two thousand nine eighty five. Congrats. He ate your touchscreen.",
+      "sfx_before": "scrape",
+      "react": {
+        "volt": "dead",
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "volt",
+      "emotion": "dead",
+      "text": "How do I drive without a screen?!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "smug",
+      "text": "He's still hungry, sweetie. Under a thousand pounds is free."
+    }
+  ]
+}

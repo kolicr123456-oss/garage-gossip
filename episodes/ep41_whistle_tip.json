@@ -1,0 +1,92 @@
+{
+  "title": "California cracks down on whistle tips. The WRX goes quiet",
+  "scene": "snow_lot",
+  "cast": [
+    "turbo",
+    "brenda",
+    "rusty"
+  ],
+  "music": "sneaky",
+  "music_seed": 4141,
+  "start_emotions": {
+    "turbo": "proud",
+    "brenda": "tired",
+    "rusty": "tired"
+  },
+  "lines": [
+    {
+      "who": "turbo",
+      "emotion": "proud",
+      "text": "Good morning, everybody! That's not an exhaust! That's a battle cry!",
+      "sfx_before": "rev",
+      "react": {
+        "brenda": "tired",
+        "rusty": "tired"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, it's six a.m. You sound like a tea kettle that lost a fight."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Bad news, kid. California can now hold your registration over a whistle tip muffler.",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "A hold?! That whistle is my whole personality!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "Relax, kid. I've been on hold with my insurance since two thousand nine."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Alright. Whistle's out. Stock muffler's in. Give it a rev.",
+      "sfx_before": "thud"
+    },
+    {
+      "who": "turbo",
+      "emotion": "sad",
+      "text": "That's it?! I sound like a dishwasher!",
+      "sfx_before": "start"
+    },
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Wait. I'm quiet, but I can still hear whistling. Who's whistling?!",
+      "pause": 0.3
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Oh, that's Gary. Two years of your mornings. He learned it.",
+      "react": {
+        "turbo": "shocked",
+        "brenda": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "angry",
+      "text": "Joe! Put a registration hold on the mushroom!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "panic",
+      "text": "Too late, sweetie. He's teaching the goat.",
+      "react": {
+        "turbo": "dead",
+        "rusty": "happy"
+      }
+    }
+  ]
+}
