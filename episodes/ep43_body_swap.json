@@ -1,0 +1,94 @@
+{
+  "title": "A van at CES swaps its whole body. The minivan wants in",
+  "scene": "garage",
+  "cast": [
+    "turbo",
+    "brenda",
+    "dave"
+  ],
+  "music": "bouncy",
+  "music_seed": 4343,
+  "start_emotions": {
+    "turbo": "shocked",
+    "brenda": "tired",
+    "dave": "neutral"
+  },
+  "lines": [
+    {
+      "who": "turbo",
+      "emotion": "shocked",
+      "text": "Wait! There's a van that can swap its whole body?! Same wheels, new top?!",
+      "sfx_before": "boing",
+      "react": {
+        "brenda": "shocked"
+      }
+    },
+    {
+      "who": "dave",
+      "emotion": "proud",
+      "text": "Kia's showing it at CES, bro! Pickup Monday! Delivery van Tuesday!"
+    },
+    {
+      "who": "brenda",
+      "emotion": "tired",
+      "text": "Sweetie, I've been the same minivan for nine years. Joe, make me a convertible."
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "One convertible. Coming right up.",
+      "sfx_before": "crank",
+      "sfx_after": "thud",
+      "react": {
+        "turbo": "shocked",
+        "dave": "shocked"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "happy",
+      "text": "Oh. The wind. Nobody's kicking my seat. Nobody wants a snack."
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "Brenda! Where did your top half go?!"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Rented it out. Some guy's running it as a food truck."
+    },
+    {
+      "who": "brenda",
+      "emotion": "shocked",
+      "text": "My top half?! It has nine years of crushed cereal in the floor!",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Yep. He sells it as granola. Twelve bucks a bowl.",
+      "sfx_before": "chime"
+    },
+    {
+      "who": "dave",
+      "emotion": "happy",
+      "text": "Bro, I had three bowls! Kinda tastes like goat!",
+      "react": {
+        "brenda": "angry"
+      }
+    },
+    {
+      "who": "brenda",
+      "emotion": "smug",
+      "text": "Nine years I hauled that cereal for free. Joe, get my top back. I'm opening a franchise.",
+      "react": {
+        "turbo": "happy",
+        "dave": "shocked"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Toyota recalls broken horns. The Corolla wants in",
+  "scene": "street",
+  "cast": [
+    "turbo",
+    "rusty",
+    "volt"
+  ],
+  "music": "funky",
+  "music_seed": 4444,
+  "start_emotions": {
+    "rusty": "happy",
+    "turbo": "neutral",
+    "volt": "smug"
+  },
+  "lines": [
+    {
+      "who": "rusty",
+      "emotion": "happy",
+      "text": "Joe! Toyota's recalling almost ninety thousand cars because the horns might quit! Fix mine!",
+      "sfx_before": "crank"
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Rusty. That recall's a brand new electric Toyota. In China."
+    },
+    {
+      "who": "rusty",
+      "emotion": "proud",
+      "text": "Still a Toyota! My horn quit in two thousand nine! I'm a recall with extra steps!"
+    },
+    {
+      "who": "turbo",
+      "emotion": "panic",
+      "text": "No horn?! Then how do you warn people?!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "My owner rolls the window down and yells, beep! Real loud. Real hurt."
+    },
+    {
+      "who": "volt",
+      "emotion": "smug",
+      "text": "Amateur. My horn plays custom sounds. Today I went with applause.",
+      "sfx_after": "horn",
+      "react": {
+        "turbo": "happy"
+      }
+    },
+    {
+      "who": "joe",
+      "emotion": "neutral",
+      "text": "Hey, Rusty. Found a letter in your glovebox. Free horn repair. Dated two thousand nine.",
+      "sfx_before": "beep",
+      "react": {
+        "rusty": "shocked",
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "turbo",
+      "emotion": "happy",
+      "text": "Rusty! You can finally honk!"
+    },
+    {
+      "who": "rusty",
+      "emotion": "neutral",
+      "text": "Nah. Toss it, Joe."
+    },
+    {
+      "who": "volt",
+      "emotion": "shocked",
+      "text": "Why?! It's free!",
+      "react": {
+        "turbo": "shocked"
+      }
+    },
+    {
+      "who": "rusty",
+      "emotion": "smug",
+      "text": "Kid, yelling beep is the only cardio my owner gets.",
+      "react": {
+        "volt": "dead",
+        "turbo": "shocked"
+      }
+    }
+  ]
+}
